@@ -85,7 +85,7 @@ Instructions on how to accomplish this are beyond the scope of this page, but he
     The default port for the Minecraft server is: 25565.
     If you wish to run multiple world servers using this script, you will want to open a range of ports (for example 25565 - 25575).
 
-See [Firewall Examples](Firewall-Examples) for more details.
+See [Firewall Examples](wiki/Firewall-Examples) for more details.
 
 
 ## Usage
