@@ -134,8 +134,8 @@ This way, you can just use minecraft [option]
 <dd>Backup the Minecraft world. Backup all worlds by default.</dd>
 <dt>map [world]</dt>
 <dd>Run the Minecraft Overviewer mapping software on the Minecraft world. Maps all worlds by default.</dd>
-<dt>update [package]</dt>
-<dd>Update a software package. Update the server software and any addons by default.</dd>
+<dt>update</dt>
+<dd>Update the client and server software packages.</dd>
 </dl>
 
 ### Examples
