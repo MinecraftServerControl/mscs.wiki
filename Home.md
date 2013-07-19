@@ -11,7 +11,7 @@ A powerful command-line control script for Linux-powered Minecraft servers.
 * Start, stop, and restart single or multiple worlds.
 * LSB-compatible init script, allows for seamless integration with your server's startup and shutdown sequences.
 * Map worlds using the overviewer mapping software.
-* Backup worlds, and remove backups older than X days.
+* [Backup](wiki/Backup-and-Restore) worlds, and remove backups older than X days.
 * Update the server software and installed addons.
 * Send commands to a world server from the command line.
 
@@ -45,7 +45,7 @@ We've made an attempt to utilize only features that are normally installed in mo
 * Python 2/3 - Required by the Minecraft Overviewer mapping software.
 * GNU screen - Allows the script to run the Java server process as a background daemon and send commands to the server.
 * GNU wget - Allows the script to download software updates via the internet.
-* rdiff-backup - Used for the incremental backups.
+* rdiff-backup - Used for the incremental [backups](wiki/Backup-and-Restore).
 * iptables - Although not explicitly required, a good firewall should be installed.
 
 If you are running Debian or Ubuntu, you can make sure that these are installed by running:
@@ -55,7 +55,7 @@ If you are running Debian or Ubuntu, you can make sure that these are installed 
 
 
 ## Mapping Software
-The script uses the [Minecraft Overviewer](http://overviewer.org) mapping software to generate maps of your worlds.
+The script uses the [Minecraft Overviewer](http://overviewer.org) mapping software to generate maps of your worlds.<br>
 The Minecraft Overviewer is a command-line tool for rendering high-resolution maps of Minecraft worlds. It generates a set of static html and image files and uses the Google Maps API to display a nice interactive map.
 
 You can download premade binaries for supported systems (Debian/Ubuntu, CentOS/RHEL/Fedora), or build your own binary from source if needed.
@@ -79,7 +79,7 @@ Note: The world name should not contain a space. Leave the IP address blank if i
 
 
 ## Firewall / NAT
-If you have a firewall installed on your computer, or a router using NAT installed in your network, you will need to route some ports to your server.
+If you have a firewall installed on your computer, or a router using NAT installed in your network, you will need to route some ports to your server.<br>
 Instructions on how to accomplish this are beyond the scope of this page, but here are some things you will need to know:
 
     The default port for the Minecraft server is: 25565.
@@ -104,7 +104,7 @@ You can also add this line to your `~/.bash_aliases` for ease of use
 
     alias minecraft="sudo /etc/init.d/minecraft_server"
 
-This way, you can just use minecraft [option]
+This way, you can just use minecraft `<option>`
 
 ## Options
 <dl>
@@ -131,7 +131,8 @@ This way, you can just use minecraft [option]
 <dt>logrotate [world]</dt>
 <dd>Rotate the server.log file. Rotates the server.log file for all worlds by default.</dd>
 <dt>backup [world]</dt>
-<dd>Backup the Minecraft world. Backup all worlds by default.</dd>
+<dd>Backup the Minecraft world. Backup all worlds by default.<br>
+You can find more info about backups and how to restore [here](wiki/Backup-and-Restore)</dd>
 <dt>map [world]</dt>
 <dd>Run the Minecraft Overviewer mapping software on the Minecraft world. Maps all worlds by default.</dd>
 <dt>update</dt>
@@ -175,7 +176,7 @@ Just be sure to change /2 to the number the error reffers to.
 ## Message of the Day (MOTD)
 To whisper a message of the day to users as they log into the world, you can add a file called `motd.txt` to the `/home/minecraft` directory.
 
-You can also specify a per-world message of the day by making a `[worldname].motd` file in the `/home/minecraft/worlds` directory.
+You can also specify a per-world message of the day by making a ``<worldname>`.motd` file in the `/home/minecraft/worlds` directory.
 
 
 ### Global MOTD
@@ -276,13 +277,12 @@ Modify the following lines of code in the script.
 ## Issues
 We have only tested this code in a Debian/Ubuntu environment, but there is no reason that it shouldn't work in any appropriately configured UNIX-like environment, including Apple Mac OSX and the other BSD variants, with only minor modifications.
 
-If you experience errors running this script, please post a copy of the error message and a note detailing the operating environment where the error occurs to the support thread, and we will try to
-work out a solution with you.
+If you experience errors running this script, please post a copy of the error message and a note detailing the operating environment where the error occurs to the support thread, and we will try to work out a solution with you.
 
-Support thread:  http://www.minecraftforum.net/viewtopic.php?f=10&t=129833
+Support thread:  http://www.minecraftforum.net/viewtopic.php?f=10&t=129833<br>
 Github Issues:  https://github.com/sandain/MinecraftServerControlScript/issues
 
 
 
 ## License
-See [LICENSE]()
+See [LICENSE](https://github.com/sandain/MinecraftServerControlScript/blob/master/LICENSE)
