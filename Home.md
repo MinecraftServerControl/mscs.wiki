@@ -1,3 +1,4 @@
+# Minecraft Server Control Script
 A powerful command-line control script for Linux-powered Minecraft servers.
 
 ## Features
