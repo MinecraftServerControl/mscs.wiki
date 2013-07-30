@@ -50,7 +50,7 @@ http://www.nongnu.org/rdiff-backup/examples.html#restore
 
 As you can see, it can be as simple as copying the contents of the directory and you get the most current backup.
 
-    cp -a /home/minecraft/backups/steve /home/minecraft/worlds/steve
+    cp -a /home/minecraft/backups/steve /home/minecraft/worlds
 
 You can also specify how long ago you want to restore.
 
@@ -58,16 +58,16 @@ You can also specify how long ago you want to restore.
 
 Restore the latest backup to the destination directory.
 
-    rdiff-backup -r now /home/minecraft/backups/steve /home/minecraft/worlds/steve/
+    rdiff-backup -r now /home/minecraft/backups/steve/ /home/minecraft/worlds/steve
 
 Restore from a backup made 10 days ago.
 
-    rdiff-backup -r 10D /home/minecraft/backups/steve /home/minecraft/worlds/steve/
+    rdiff-backup -r 10D /home/minecraft/backups/steve/ /home/minecraft/worlds/steve
 
 Other acceptable time strings include `5m4s` (5 minutes and 4 seconds) and `2013-03-05` (March 5th, 2013).
 
-    rdiff-backup -r 5m4s /home/minecraft/backups/steve /home/minecraft/worlds/steve/
-    rdiff-backup -r 2013-03-05 /home/minecraft/backups/steve /home/minecraft/worlds/steve/
+    rdiff-backup -r 5m4s /home/minecraft/backups/steve/ /home/minecraft/worlds/steve
+    rdiff-backup -r 2013-03-05 /home/minecraft/backups/steve/ /home/minecraft/worlds/steve
 
 If you want something a bit more specific, such as the exact backup made, you can get a list of all the increments in the backup.
 
@@ -107,7 +107,7 @@ Lets say I want to restore from Sun Jul 29 16:00:22 2012
 
 To restore with this timestamp, use the time code in between `increments.` and `.dir` in our restore command
 
-    rdiff-backup -r 2012-07-29T16:00:22-06:00 /home/minecraft/backups/steve /home/minecraft/worlds/steve/
+    rdiff-backup -r 2012-07-29T16:00:22-06:00 /home/minecraft/backups/steve/ /home/minecraft/worlds/steve
 
 This will restore the backup made Sun Jul 29, 2012 at 16:00:22
 
