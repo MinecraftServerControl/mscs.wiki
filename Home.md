@@ -49,7 +49,7 @@ We've made an attempt to utilize only features that are normally installed in mo
 
 If you are running Debian or Ubuntu, you can make sure that these are installed by running:
 
-    sudo apt-get install openjdk-7-jre perl python screen wget rdiff-backup iptables
+    sudo apt-get install default-jre perl python screen wget rdiff-backup iptables
 
 
 
