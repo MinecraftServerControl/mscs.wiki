@@ -62,19 +62,8 @@ You can download premade binaries for supported systems (Debian/Ubuntu, CentOS/R
 
 
 ## Multiple Worlds
-The script can handle running multiple Minecraft world servers, just add each server to the `/home/minecraft/worlds.conf` file that will be generated on the first run.
+The script can handle running multiple Minecraft world servers, just add a directory for the world to the /home/minecraft/worlds/ directory.  A server.properties file must exist in the world directory in order for the server to start.
 
-Example worlds.conf file for two worlds named alpha, beta, gamma, delta, and epsilon and the ports that they run on:
-
-    # Minecraft world configuration file
-    # <world> <port> <ip>
-    alpha 25565
-    beta 25566
-    gamma 25567
-    delta 25568
-    epsilon 25569
-
-Note: The world name should not contain a space. Leave the IP address blank if it is not needed.
 
 
 ## Firewall / NAT
