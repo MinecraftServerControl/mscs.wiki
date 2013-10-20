@@ -3,15 +3,14 @@ A powerful command-line control script for Linux-powered Minecraft servers.
 
 ## Features
 * Run multiple Minecraft worlds.
+* Start, stop, and restart single or multiple worlds.
 * Supports CraftBukkit in addition to the standard Mojang server distribution.
 * Users automatically notified of important server events.
-* Keep track of users logged into the world servers.
-* Display a Message Of The Day (MOTD) to users logging into a world server.
-* Start, stop, and restart single or multiple worlds.
+* Uses the Minecraft [Query protocol](http://wiki.vg/Query) to keep track of current server conditions.
 * LSB-compatible init script, allows for seamless integration with your server's startup and shutdown sequences.
-* Map worlds using the overviewer mapping software.
+* Map worlds using the [Minecraft Overviewer](http://overviewer.org/) mapping software.
 * [Backup](wiki/Backup-and-Restore) worlds, and remove backups older than X days.
-* Update the server software and installed addons.
+* Update the server and client software.
 * Send commands to a world server from the command line.
 
 See the Usage section below for a description on how to use these features.
