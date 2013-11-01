@@ -4,6 +4,7 @@ A powerful command-line control script for Linux-powered Minecraft servers.
 ## Features
 * Run multiple Minecraft worlds.
 * Start, stop, and restart single or multiple worlds.
+* Create, delete, disable, and enable worlds.
 * Supports CraftBukkit in addition to the standard Mojang server distribution.
 * Users automatically notified of important server events.
 * Uses the Minecraft [Query protocol](http://wiki.vg/Query) to keep track of current server conditions.
@@ -61,7 +62,7 @@ You can download premade binaries for supported systems (Debian/Ubuntu, CentOS/R
 
 
 ## Multiple Worlds
-The script can handle running multiple Minecraft world servers, just add a directory for the world to the /home/minecraft/worlds/ directory.  A server.properties file must exist in the world directory in order for the server to start.
+The script can handle running multiple Minecraft world servers.  See the description for the 'create' world option below.
 
 
 
@@ -105,6 +106,14 @@ This way, you can just use minecraft `<option>`
 <dd>Restart the Minecraft world server. Restarts all world servers by default.</dd>
 <dt>force-restart [world]</dt>
 <dd>Forcibly restart the Minecraft world server. Forcibly restarts all world servers by default.</dd>
+<dt>create [world] [port] [ip]</dt>
+<dd>Create a Minecraft world server.  The world name and port must be provided, the IP address is usually blank.</dd>
+<dt>delete [world]</dt>
+<dd>Delete a Minecraft world server.</dd>
+<dt>disable [world]</dt>
+<dd>Temporarily disable a world server.</dd>
+<dt>enable [world]</dt>
+<dd>Enable a disabled world server.</dd>
 <dt>status [world]</dt>
 <dd>Display the status of the Minecraft world server. Display the status of all world servers by default.</dd>
 <dt>send [world] [command]</dt>
@@ -131,6 +140,10 @@ To start all of the world servers, issue the command:
 
     /etc/init.d/minecraft_server start
 
+To create a world named alpha, issue the command:
+
+    /etc/init.d/minecraft_server create alpha 25565
+
 To start just the world named alpha, issue the command:
 
     /etc/init.d/minecraft_server start alpha
@@ -146,17 +159,7 @@ ie.
 
 
 ## Screen
-The screen option allows an admin to connect to and interact with the Screen holding the Minecraft world server's console. To exit out of this Screen requires the admin to hit `Ctrl-A`, followed the letter `d`.
-
-Screen needs read/write permission to the terminal window that you are currently connected to. If you ssh onto your server using the same user name (minecraft) that this script is using, you should have no problem. If you use a different user to login, you might find yourself with the following error message:
-
-    Cannot open your terminal '/dev/pts/2' - please check.
-
-You can easily fix this problem with:
-
-    sudo chmod o+rw /dev/pts/2
-
-Just be sure to change /2 to the number the error reffers to.
+The screen option allows an admin to connect to and interact with the Screen holding the Minecraft world server's console.  To exit out of this Screen requires the admin to hit Ctrl-A, followed by the letter d.
 
 
 
