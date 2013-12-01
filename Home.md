@@ -45,11 +45,12 @@ We've made an attempt to utilize only features that are normally installed in mo
 * GNU screen - Allows the script to run the Java server process as a background daemon and send commands to the server.
 * GNU wget - Allows the script to download software updates via the internet.
 * rdiff-backup - Used for the incremental [backups](wiki/Backup-and-Restore).
+* Socat - Allows the script to communicate with the Minecraft server.
 * iptables - Although not explicitly required, a good firewall should be installed.
 
 If you are running Debian or Ubuntu, you can make sure that these are installed by running:
 
-    sudo apt-get install default-jre perl python screen wget rdiff-backup iptables
+    sudo apt-get install default-jre perl python screen wget rdiff-backup socat iptables
 
 
 
