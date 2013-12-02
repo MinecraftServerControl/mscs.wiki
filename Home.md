@@ -27,7 +27,7 @@ The following commands will work in Debian and Ubuntu like environments, ymmv in
     sudo chmod 755 /etc/init.d/minecraft_server
     sudo update-rc.d minecraft_server defaults
 
-For Bash programmable completion support, you need to copy the mscs_completion script to `/etc/back_completion.d`.
+For Bash programmable completion support, you need to copy the mscs_completion script to `/etc/bash_completion.d`.
 
     sudo cp mscs_completion /etc/bash_completion.d/mscs_completion
 
