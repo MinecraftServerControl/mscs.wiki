@@ -46,7 +46,6 @@ We've made an attempt to utilize only features that are normally installed in mo
 * Java 6/7 JRE - The Minecraft server software requires this.
 * Perl 5 - Most, if not all, Unix and Linux like systems have this preinstalled.
 * Python 2/3 - Required by the Minecraft Overviewer mapping software.
-* GNU screen - Allows the script to run the Java server process as a background daemon and send commands to the server.
 * GNU wget - Allows the script to download software updates via the internet.
 * rdiff-backup - Used for the incremental [backups](wiki/Backup-and-Restore).
 * Socat - Allows the script to communicate with the Minecraft server.
@@ -54,7 +53,7 @@ We've made an attempt to utilize only features that are normally installed in mo
 
 If you are running Debian or Ubuntu, you can make sure that these are installed by running:
 
-    sudo apt-get install default-jre perl python screen wget rdiff-backup socat iptables
+    sudo apt-get install default-jre perl python wget rdiff-backup socat iptables
 
 
 
@@ -123,8 +122,6 @@ This way, you can just use minecraft `<option>`
 <dd>Display the status of the Minecraft world server. Display the status of all world servers by default.</dd>
 <dt>send [world] [command]</dt>
 <dd>Send a command to a Minecraft world server.</dd>
-<dt>screen [world]</dt>
-<dd>Connect to the Screen holding the world's console. See more detailed notes below.</dd>
 <dt>watch [world]</dt>
 <dd>Watch the log file for the Minecraft world server.</dd>
 <dt>sync [world]</dt>
@@ -160,11 +157,6 @@ To send a command to a world server, issue the command:
 ie.
 
     /etc/inid.d/minecraft_server send alpha say Hello world!
-
-
-
-## Screen
-The screen option allows an admin to connect to and interact with the Screen holding the Minecraft world server's console.  To exit out of this Screen requires the admin to hit Ctrl-A, followed by the letter d.
 
 
 
