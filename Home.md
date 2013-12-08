@@ -19,25 +19,33 @@ See the Usage section below for a description on how to use these features.
 
 
 ## Installation
-To get your server to run the script on startup, and cleanly down the server on shutdown, you need to copy the minecraft_server script to `/etc/init.d`, set execute permissions on the file, and instruct the system to use the script on startup and shutdown.
+To get your server to run the script on startup, and cleanly down the server
+on shutdown, the minecraft_server script must be copied to `/etc/init.d`,
+have its execute permissions set, and the system must be instructed to use
+the script on startup and shutdown.  For Bash programmable completion
+support, the mscs_completion script must be copied to 
+`/etc/bash_completion.d`.  For security reasons, the script uses a user
+account named minecraft rather than root and the account must be created
+before the script is used.
 
-The following commands will work in Debian and Ubuntu like environments, ymmv in others.
+This can all be done automatically with the included Makefile in Debian and
+Ubuntu like environments by running:
+
+    sudo make install
+
+
+It can also be accomplished manually with the following commands:
 
     sudo cp minecraft_server /etc/init.d/minecraft_server
+    sudo cp mscs_completion /etc/bash_completion.d/mscs_completion
     sudo chmod 755 /etc/init.d/minecraft_server
     sudo update-rc.d minecraft_server defaults
-
-For Bash programmable completion support, you need to copy the mscs_completion script to `/etc/bash_completion.d`.
-
-    sudo cp mscs_completion /etc/bash_completion.d/mscs_completion
-
-For security reasons, the script uses a user account named `minecraft` rather than `root`. As such, you need to create the user before using this script:
-
     sudo adduser minecraft
 
-If the Minecraft server software is not located when the server start command is issued, the software will be downloaded to the proper location
+The Minecraft server software will be automatically downloaded to the
+following location on the first run:
 
-    /home/minecraft/minecraft_server/minecraft_server.jar
+    /home/minecraft/minecraft_server/
 
 
 
