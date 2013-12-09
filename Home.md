@@ -75,7 +75,7 @@ You can [download](http://overviewer.org/downloads) premade binaries for support
 
 Repositories:
 * [Debian/Ubuntu](http://overviewer.org/debian/info)
-* [CentOS/RHEL/Fedora](http://overviewer.org/rpms/info)
+* [RHEL/CentOS/Fedora](http://overviewer.org/rpms/info)
 
 
 ### Firewall / NAT
