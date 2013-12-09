@@ -116,38 +116,38 @@ This way, you can just use
     * Start the Minecraft world server. Starts all world servers by default.
 * stop [world]
     * Stop the Minecraft world server. Stops all world servers by default.
-<dt>force-stop [world]</dt>
-<dd>Forcibly stop the Minecraft world server. Forcibly stops all world servers by default.</dd>
-<dt>restart [world]</dt>
-<dd>Restart the Minecraft world server. Restarts all world servers by default.</dd>
-<dt>force-restart [world]</dt>
-<dd>Forcibly restart the Minecraft world server. Forcibly restarts all world servers by default.</dd>
-<dt>create [world] [port] [ip]</dt>
-<dd>Create a Minecraft world server.  The world name and port must be provided, the IP address is usually blank.</dd>
-<dt>delete [world]</dt>
-<dd>Delete a Minecraft world server.</dd>
-<dt>disable [world]</dt>
-<dd>Temporarily disable a world server.</dd>
-<dt>enable [world]</dt>
-<dd>Enable a disabled world server.</dd>
-<dt>status [world]</dt>
-<dd>Display the status of the Minecraft world server. Display the status of all world servers by default.</dd>
-<dt>send [world] [command]</dt>
-<dd>Send a command to a Minecraft world server.</dd>
-<dt>watch [world]</dt>
-<dd>Watch the log file for the Minecraft world server.</dd>
-<dt>sync [world]</dt>
-<dd>Synchronize the data stored in the mirror images of the Minecraft world server. Synchronizes all of the world servers by default. This option is only available when the mirror image option is enabled.</dd>
-<dt>logrotate [world]</dt>
-<dd>Rotate the server.log file. Rotates the server.log file for all worlds by default.</dd>
-<dt>backup [world]</dt>
-<dd>Backup the Minecraft world. Backup all worlds by default.<br>
-You can find more info about backups and how to restore [here](wiki/Backup-and-Restore)</dd>
-<dt>map [world]</dt>
-<dd>Run the Minecraft Overviewer mapping software on the Minecraft world. Maps all worlds by default.</dd>
-<dt>update</dt>
-<dd>Update the client and server software packages.</dd>
-</dl>
+* force-stop [world]
+    * Forcibly stop the Minecraft world server. Forcibly stops all world servers by default.
+* restart [world]
+    * Restart the Minecraft world server. Restarts all world servers by default.
+* force-restart [world]
+    * Forcibly restart the Minecraft world server. Forcibly restarts all world servers by default.
+* create [world] [port] [ip]
+    * Create a Minecraft world server.  The world name and port must be provided, the IP address is usually blank.
+* delete [world]
+    * Delete a Minecraft world server.
+* disable [world]
+    * Temporarily disable a world server.
+* enable [world]
+    * Enable a disabled world server.
+* status [world]
+    * Display the status of the Minecraft world server. Display the status of all world servers by default.
+* send [world] [command]
+    * Send a command to a Minecraft world server.
+* watch [world]
+    * Watch the log file for the Minecraft world server.
+* sync [world]
+    * Synchronize the data stored in the mirror images of the Minecraft world server. Synchronizes all of the world servers by default. This option is only available when the mirror image option is enabled.
+* logrotate [world]
+    * Rotate the server.log file. Rotates the server.log file for all worlds by default.
+* backup [world]
+    * Backup the Minecraft world. Backup all worlds by default.
+You can find more info about backups and how to restore [here](wiki/Backup-and-Restore)
+* map [world]
+    * Run the Minecraft Overviewer mapping software on the Minecraft world. Maps all worlds by default.
+* update
+    * Update the client and server software packages.
+
 
 ### Examples
 To start all of the world servers, issue the command:
