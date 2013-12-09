@@ -67,7 +67,7 @@ If you are running Debian or Ubuntu, you can make sure that these are installed 
 
 
 
-## Mapping Software
+### Mapping Software
 The script uses the [Minecraft Overviewer](http://overviewer.org) mapping software to generate maps of your worlds.<br>
 The Minecraft Overviewer is a command-line tool for rendering high-resolution maps of Minecraft worlds. It generates a set of static html and image files and uses the Google Maps API to display a nice interactive map.
 
@@ -75,12 +75,7 @@ You can download premade binaries for supported systems (Debian/Ubuntu, CentOS/R
 
 
 
-## Multiple Worlds
-The script can handle running multiple Minecraft world servers.  See the description for the 'create' world option below.
-
-
-
-## Firewall / NAT
+### Firewall / NAT
 If you have a firewall installed on your computer, or a router using NAT installed in your network, you will need to route some ports to your server.<br>
 Instructions on how to accomplish this are beyond the scope of this page, but here are some things you will need to know:
 
