@@ -132,10 +132,14 @@ This way, you can just use
     * Enable a disabled world server.
 * list [option]
     * Display a list of worlds. Options:
-        * enabled   Display a list of enabled worlds, default.
-        * disabled  Display a list of disabled worlds.
-        * running   Display a list of running worlds.
-        * stopped   Display a list of stopped worlds.
+        * enabled
+            * Display a list of enabled worlds, default.
+        * disabled
+            * Display a list of disabled worlds.
+        * running
+            * Display a list of running worlds.
+        * stopped
+            * Display a list of stopped worlds.
 * status [world]
     * Display the status of the Minecraft world server. Display the status of all world servers by default.
 * send [world] [command]
