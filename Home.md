@@ -5,7 +5,7 @@ A powerful command-line control script for Linux-powered Minecraft servers.
 * [Features](https://github.com/sandain/MinecraftServerControlScript/wiki#features)
 * [Installation](https://github.com/sandain/MinecraftServerControlScript/wiki#installation)
 * [Usage](https://github.com/sandain/MinecraftServerControlScript/wiki#usage)
-
+* [MOTD](https://github.com/sandain/MinecraftServerControlScript/wiki#message-of-the-day-motd)
 
 
 ## Features
