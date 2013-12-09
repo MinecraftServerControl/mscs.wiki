@@ -104,7 +104,8 @@ You can also add this line to your `~/.bash_aliases` for ease of use
 
     alias minecraft="sudo /etc/init.d/minecraft_server"
 
-This way, you can just use minecraft `<option>`
+This way, you can just use 
+    minecraft <option>
 
 ## Options
 <dl>
