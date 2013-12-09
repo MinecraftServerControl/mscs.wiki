@@ -8,6 +8,8 @@ A powerful command-line control script for Linux-powered Minecraft servers.
 * [Message Of The Day](https://github.com/sandain/MinecraftServerControlScript/wiki#message-of-the-day-motd)
 * [CraftBukkit](https://github.com/sandain/MinecraftServerControlScript/wiki#craftbukkit)
 * [Lib Notify](https://github.com/sandain/MinecraftServerControlScript/wiki#lib-notify)
+* [Issues](https://github.com/sandain/MinecraftServerControlScript/wiki#issues)
+* [License](https://github.com/sandain/MinecraftServerControlScript/wiki#license)
 
 
 
