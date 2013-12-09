@@ -1,6 +1,8 @@
 # Minecraft Server Control Script
 A powerful command-line control script for Linux-powered Minecraft servers.
 
+
+
 ## Features
 * Run multiple Minecraft worlds.
 * Start, stop, and restart single or multiple worlds.
@@ -49,7 +51,7 @@ following location on the first run:
 
 
 
-##Requirements
+## Requirements
 We've made an attempt to utilize only features that are normally installed in most Linux and UNIX environments in this script, but there are a few requirements that this script has that may not already be in place:
 * Java 6/7 JRE - The Minecraft server software requires this.
 * Perl 5 - Most, if not all, Unix and Linux like systems have this preinstalled.
@@ -190,7 +192,7 @@ This MOTD file will be whispered to anyone on the 'alpha' world.
 
 
 
-## Colors
+### Colors
 To add colors to your Help or MOTD files, insert the following color codes into your text:
 
     §0 - black
