@@ -114,22 +114,31 @@ This way, you can just use
 ### Options
 * start [world]
     * Start the Minecraft world server. Starts all world servers by default.
+
 * stop [world]
     * Stop the Minecraft world server. Stops all world servers by default.
+
 * force-stop [world]
     * Forcibly stop the Minecraft world server. Forcibly stops all world servers by default.
+
 * restart [world]
     * Restart the Minecraft world server. Restarts all world servers by default.
+
 * force-restart [world]
     * Forcibly restart the Minecraft world server. Forcibly restarts all world servers by default.
+
 * create [world] [port] [ip]
     * Create a Minecraft world server.  The world name and port must be provided, the IP address is usually blank.
+
 * delete [world]
     * Delete a Minecraft world server.
+
 * disable [world]
     * Temporarily disable a world server.
+
 * enable [world]
     * Enable a disabled world server.
+
 * list [option]
     * Display a list of worlds. Options:
         * enabled
@@ -140,21 +149,28 @@ This way, you can just use
             * Display a list of running worlds.
         * stopped
             * Display a list of stopped worlds.
+
 * status [world]
     * Display the status of the Minecraft world server. Display the status of all world servers by default.
+
 * send [world] [command]
     * Send a command to a Minecraft world server.
+
 * watch [world]
     * Watch the log file for the Minecraft world server.
+
 * sync [world]
     * Synchronize the data stored in the mirror images of the Minecraft world server. Synchronizes all of the world servers by default. This option is only available when the mirror image option is enabled.
+
 * logrotate [world]
     * Rotate the server.log file. Rotates the server.log file for all worlds by default.
+
 * backup [world]
-    * Backup the Minecraft world. Backup all worlds by default.
-You can find more info about backups and how to restore [here](wiki/Backup-and-Restore)
+    * Backup the Minecraft world. Backup all worlds by default.  You can find more info about backups and how to restore [here](wiki/Backup-and-Restore)
+
 * map [world]
     * Run the Minecraft Overviewer mapping software on the Minecraft world. Maps all worlds by default.
+
 * update
     * Update the client and server software packages.
 
