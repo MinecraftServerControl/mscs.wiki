@@ -2,7 +2,10 @@
 A powerful command-line control script for Linux-powered Minecraft servers.
 
 ## Index
-(Features)[https://github.com/sandain/MinecraftServerControlScript/wiki#features]
+[Features](https://github.com/sandain/MinecraftServerControlScript/wiki#features)
+[Installation](https://github.com/sandain/MinecraftServerControlScript/wiki#installation)
+[Usage](https://github.com/sandain/MinecraftServerControlScript/wiki#Usage)
+
 
 
 ## Features
