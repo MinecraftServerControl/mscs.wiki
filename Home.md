@@ -111,12 +111,11 @@ This way, you can just use
     minecraft <option>
 
 
-## Options
-<dl>
-<dt>start [world]</dt>
-<dd>Start the Minecraft world server. Starts all world servers by default.</dd>
-<dt>stop [world]</dt>
-<dd>Stop the Minecraft world server. Stops all world servers by default.</dd>
+### Options
+* start [world]
+    Start the Minecraft world server. Starts all world servers by default.
+* stop [world]
+    Stop the Minecraft world server. Stops all world servers by default.
 <dt>force-stop [world]</dt>
 <dd>Forcibly stop the Minecraft world server. Forcibly stops all world servers by default.</dd>
 <dt>restart [world]</dt>
