@@ -6,7 +6,7 @@ A powerful command-line control script for Linux-powered Minecraft servers.
 * [Installation](https://github.com/sandain/MinecraftServerControlScript/wiki#installation)
 * [Usage](https://github.com/sandain/MinecraftServerControlScript/wiki#usage)
 * [Message Of The Day](https://github.com/sandain/MinecraftServerControlScript/wiki#message-of-the-day-motd)
-
+* [CraftBukkit](https://github.com/sandain/MinecraftServerControlScript/wiki#craftbukkit)
 
 ## Features
 * Run multiple Minecraft worlds.
