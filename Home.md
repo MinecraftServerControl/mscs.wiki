@@ -71,8 +71,11 @@ If you are running Debian or Ubuntu, you can make sure that these are installed 
 The script uses the [Minecraft Overviewer](http://overviewer.org) mapping software to generate maps of your worlds.<br>
 The Minecraft Overviewer is a command-line tool for rendering high-resolution maps of Minecraft worlds. It generates a set of static html and image files and uses the Google Maps API to display a nice interactive map.
 
-You can download premade binaries for supported systems (Debian/Ubuntu, CentOS/RHEL/Fedora), or build your own binary from source if needed.
+You can [download](http://overviewer.org/downloads) premade binaries for supported systems, or build your own binary from source if needed.
 
+Repositories:
+* [Debian/Ubuntu](http://overviewer.org/debian/info)
+* [CentOS/RHEL/Fedora](http://overviewer.org/rpms/info)
 
 
 ### Firewall / NAT
