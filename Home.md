@@ -51,7 +51,7 @@ following location on the first run:
 
 
 
-## Requirements
+### Requirements
 We've made an attempt to utilize only features that are normally installed in most Linux and UNIX environments in this script, but there are a few requirements that this script has that may not already be in place:
 * Java 6/7 JRE - The Minecraft server software requires this.
 * Perl 5 - Most, if not all, Unix and Linux like systems have this preinstalled.
