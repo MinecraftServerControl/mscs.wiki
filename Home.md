@@ -63,9 +63,9 @@ following location on the first run:
 
 ### Requirements
 We've made an attempt to utilize only features that are normally installed in most Linux and UNIX environments in this script, but there are a few requirements that this script has that may not already be in place:
-* Java 6/7 JRE - The Minecraft server software requires this.
+* Java JRE - The Minecraft server software requires this.
 * Perl 5 - Most, if not all, Unix and Linux like systems have this preinstalled.
-* Python 2/3 - Required by the Minecraft Overviewer mapping software.
+* Python - Required by the Minecraft Overviewer mapping software.
 * GNU wget - Allows the script to download software updates via the internet.
 * rdiff-backup - Used for the incremental [backups](wiki/Backup-and-Restore).
 * Socat - Allows the script to communicate with the Minecraft server.
@@ -253,34 +253,55 @@ To add colors to your Help or MOTD files, insert the following color codes into 
 
 
 
-## CraftBukkit
-To use the CraftBukkit server distribution instead of the default Mojang server, modify the following lines of code in `/etc/init.d/minecraft_server`:
+##Server Customization
+The server settings for each world can be customized by adding certain
+key/value pairs to the world's server.properties file.
 
-    ## Minecraft server options.
+The following keys are available:
+    mscs-client-version - Assign the version of the client software.
+    mscs-client-jar - Assign the .jar file for the client software.
+    mscs-client-url - Assign the download URL for the client software.
+    mscs-client-location - Assign the location of the client .jar file.
+    mscs-server-version - Assign the version of the server software.
+    mscs-server-jar - Assign the .jar file for the server software.
+    mscs-server-url - Assign the download URL for the server software.
+    mscs-server-args - Assign the arguments to the server.
+    mscs-initial-memory - Assign the initial amount of memory for the server.
+    mscs-maximum-memory - Assign the maximum amount of memory for the server.
+    mscs-server-location - Assign the location of the server .jar file.
+    mscs-server-command - Assign the command to run for the server.
+ 
+The following variables may be used in some of the values of the above keys:
+    $JAVA - The Java virtual machine.
+    $CURRENT_VERSION - The current Mojang Minecraft release version.
+    $CLIENT_VERSION - The version of the client software.
+    $SERVER_VERSION - The version of the server software.
+    $SERVER_JAR - The .jar file to run for the server.
+    $SERVER_ARGS - The arguments to the server.
+    $INITIAL_MEMORY - The initial amount of memory for the server.
+    $MAXIMUM_MEMORY - The maximum amount of memory for the server.
+    $SERVER_LOCATION - The location of the server .jar file.
 
-    # Choose only one server distribution, leave the other commented out.
+The following example key/value pairs are equivalent to the default values:
+    mscs-client-version=$CURRENT_VERSION
+    mscs-client-jar=$CLIENT_VERSION.jar
+    mscs-client-url=https://s3.amazonaws.com/Minecraft.Download/versions/$CLIENT_VERSION/$CLIENT_VERSION.jar
+    mscs-client-location=/home/minecraft/.minecraft/versions/$CLIENT_VERSION
+    mscs-server-version=$CURRENT_VERSION
+    mscs-server-jar=minecraft_server.$SERVER_VERSION.jar
+    mscs-server-url=https://s3.amazonaws.com/Minecraft.Download/versions/$SERVER_VERSION/minecraft_server.$SERVER_VERSION.jar
+    mscs-server-args=nogui
+    mscs-initial-memory=128M
+    mscs-maximum-memory=2048M
+    mscs-server-location=/home/minecraft/minecraft_server
+    mscs-server-command=$JAVA -Xms$INITIAL_MEMORY -Xmx$MAXIMUM_MEMORY -jar $SERVER_LOCATION/$SERVER_JAR $SERVER_ARGS
 
-    # Default Mojang server distribution.
-    SERVER_URL="http://www.minecraft.net/download/minecraft_server.jar"
-    SERVER_JAR="minecraft_server.jar"
-    SERVER_ARGS="nogui"
-
-    # CraftBukkit server distribution.
-    # SERVER_URL="http://ci.bukkit.org/job/dev-CraftBukkit/promotion/latest/Recommended/artifact/target/craftbukkit-0.0.1-SNAPSHOT.jar"
-    # SERVER_JAR="craftbukkit-0.0.1-SNAPSHOT.jar"
-    # SERVER_ARGS=""
-
-Bukkit plugins are world specific and are contained within the plugins directory of the world. ie.
-
-    /home/minecraft/worlds/alpha/plugins
-
-
-If you would prefer to use the same plugins directory for all of your worlds, you can create symlinks for each world. ie.
-
-    mkdir /home/minecraft/plugins
-    ln -s /home/minecraft/plugins /home/minecraft/worlds/alpha/plugins
-    ln -s /home/minecraft/plugins /home/minecraft/worlds/beta/plugins
-
+The following example key/value pairs will use the latest CraftBukkit recommended build:
+    mscs-server-jar=craftbukkit.jar
+    mscs-server-url=http://dl.bukkit.org/latest-rb/craftbukkit.jar
+    mscs-server-args=
+    mscs-initial-memory=128M
+    mscs-maximum-memory=2048M
 
 
 ## Lib Notify
