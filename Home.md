@@ -258,6 +258,7 @@ The server settings for each world can be customized by adding certain
 key/value pairs to the world's server.properties file.
 
 The following keys are available:
+
     mscs-client-version - Assign the version of the client software.
     mscs-client-jar - Assign the .jar file for the client software.
     mscs-client-url - Assign the download URL for the client software.
@@ -272,6 +273,7 @@ The following keys are available:
     mscs-server-command - Assign the command to run for the server.
  
 The following variables may be used in some of the values of the above keys:
+
     $JAVA - The Java virtual machine.
     $CURRENT_VERSION - The current Mojang Minecraft release version.
     $CLIENT_VERSION - The version of the client software.
@@ -283,6 +285,7 @@ The following variables may be used in some of the values of the above keys:
     $SERVER_LOCATION - The location of the server .jar file.
 
 The following example key/value pairs are equivalent to the default values:
+
     mscs-client-version=$CURRENT_VERSION
     mscs-client-jar=$CLIENT_VERSION.jar
     mscs-client-url=https://s3.amazonaws.com/Minecraft.Download/versions/$CLIENT_VERSION/$CLIENT_VERSION.jar
@@ -297,6 +300,7 @@ The following example key/value pairs are equivalent to the default values:
     mscs-server-command=$JAVA -Xms$INITIAL_MEMORY -Xmx$MAXIMUM_MEMORY -jar $SERVER_LOCATION/$SERVER_JAR $SERVER_ARGS
 
 The following example key/value pairs will use the latest CraftBukkit recommended build:
+
     mscs-server-jar=craftbukkit.jar
     mscs-server-url=http://dl.bukkit.org/latest-rb/craftbukkit.jar
     mscs-server-args=
