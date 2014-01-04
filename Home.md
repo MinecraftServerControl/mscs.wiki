@@ -259,30 +259,30 @@ key/value pairs to the world's server.properties file.
 
 The following keys are available:
 
-    mscs-client-version - Assign the version of the client software.
-    mscs-client-jar - Assign the .jar file for the client software.
-    mscs-client-url - Assign the download URL for the client software.
-    mscs-client-location - Assign the location of the client .jar file.
-    mscs-server-version - Assign the version of the server software.
-    mscs-server-jar - Assign the .jar file for the server software.
-    mscs-server-url - Assign the download URL for the server software.
-    mscs-server-args - Assign the arguments to the server.
-    mscs-initial-memory - Assign the initial amount of memory for the server.
-    mscs-maximum-memory - Assign the maximum amount of memory for the server.
-    mscs-server-location - Assign the location of the server .jar file.
-    mscs-server-command - Assign the command to run for the server.
+* mscs-client-version - Assign the version of the client software.
+* mscs-client-jar - Assign the .jar file for the client software.
+* mscs-client-url - Assign the download URL for the client software.
+* mscs-client-location - Assign the location of the client .jar file.
+* mscs-server-version - Assign the version of the server software.
+* mscs-server-jar - Assign the .jar file for the server software.
+* mscs-server-url - Assign the download URL for the server software.
+* mscs-server-args - Assign the arguments to the server.
+* mscs-initial-memory - Assign the initial amount of memory for the server.
+* mscs-maximum-memory - Assign the maximum amount of memory for the server.
+* mscs-server-location - Assign the location of the server .jar file.
+* mscs-server-command - Assign the command to run for the server.
  
 The following variables may be used in some of the values of the above keys:
 
-    $JAVA - The Java virtual machine.
-    $CURRENT_VERSION - The current Mojang Minecraft release version.
-    $CLIENT_VERSION - The version of the client software.
-    $SERVER_VERSION - The version of the server software.
-    $SERVER_JAR - The .jar file to run for the server.
-    $SERVER_ARGS - The arguments to the server.
-    $INITIAL_MEMORY - The initial amount of memory for the server.
-    $MAXIMUM_MEMORY - The maximum amount of memory for the server.
-    $SERVER_LOCATION - The location of the server .jar file.
+* $JAVA - The Java virtual machine.
+* $CURRENT_VERSION - The current Mojang Minecraft release version.
+* $CLIENT_VERSION - The version of the client software.
+* $SERVER_VERSION - The version of the server software.
+* $SERVER_JAR - The .jar file to run for the server.
+* $SERVER_ARGS - The arguments to the server.
+* $INITIAL_MEMORY - The initial amount of memory for the server.
+* $MAXIMUM_MEMORY - The maximum amount of memory for the server.
+* $SERVER_LOCATION - The location of the server .jar file.
 
 The following example key/value pairs are equivalent to the default values:
 
