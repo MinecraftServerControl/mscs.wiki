@@ -120,7 +120,7 @@ This way, you can just use
 
 ### Options
 * start [world]
-    * Start the Minecraft world server. Starts all world servers by default.
+    Start the Minecraft world server. Starts all world servers by default.
 
 * stop [world]
     * Stop the Minecraft world server. Stops all world servers by default.
