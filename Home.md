@@ -35,7 +35,7 @@ To get your server to run the script on startup, and cleanly down the server
 on shutdown, the minecraft_server script must be copied to `/etc/init.d`,
 have its execute permissions set, and the system must be instructed to use
 the script on startup and shutdown.  For Bash programmable completion
-support, the mscs_completion script must be copied to 
+support, the mscs_completion script must be copied to
 `/etc/bash_completion.d`.  For security reasons, the script uses a user
 account named minecraft rather than root and the account must be created
 before the script is used.
@@ -163,6 +163,9 @@ This way, you can just use
 * send [world] [command]
     * Send a command to a Minecraft world server.
 
+* console [world]
+    * Connect to the Minecraft world server's console.  Hit [Ctrl-D] to detach.
+
 * watch [world]
     * Watch the log file for the Minecraft world server.
 
@@ -203,6 +206,31 @@ ie.
 
     /etc/inid.d/minecraft_server send alpha say Hello world!
 
+
+### Import Existing Worlds
+You just need to create a new directory in the worlds folder for the world you wish to import.
+Suppose the world you wish to import is called `alpha`, you would create a new folder in `/home/minecraft/worlds`, then copy the data files over to that directory.
+
+If the directory containing the world `alpha` you wish to import looks like this:
+
+    $ ls
+    alpha
+    banned-ips.txt
+    banned-players.txt
+    crash-reports
+    logs
+    ops.txt
+    server.properties
+    white-list.txt
+
+You can just copy your world into the worlds directory:
+
+    mkdir /home/minecraft/worlds/alpha
+    cd /path/to/world/to/import/alpha
+    cp -R * /home/minecraft/worlds/alpha
+
+Make sure you check `server-port` and `query.port` in `server.properties` to make sure it does not overlap with other servers created by the MSCS script.
+If you do not have a `query.port` set, you will not be able to check the status of the world with the script.
 
 
 ## Message of the Day (MOTD)
@@ -271,7 +299,7 @@ The following keys are available:
 * mscs-maximum-memory - Assign the maximum amount of memory for the server.
 * mscs-server-location - Assign the location of the server .jar file.
 * mscs-server-command - Assign the command to run for the server.
- 
+
 The following variables may be used in some of the values of the above keys:
 
 * $JAVA - The Java virtual machine.
