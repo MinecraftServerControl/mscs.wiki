@@ -229,8 +229,8 @@ You can just copy your world into the worlds directory:
     cd /path/to/world/to/import/alpha
     cp -R * /home/minecraft/worlds/alpha
 
-Make sure you check `server-port` and `query.port` in `server.properties` to make sure it does not overlap with other servers created by the MSCS script.
-If you do not have a `query.port` set, you will not be able to check the status of the world with the script.
+Make sure you check `server-port` and `query.port` in `server.properties` to make sure it does not overlap with other servers created by the MSCS script. Also ensure that `enable-query` is set to `true`
+If you do not have `enable-query` and a `query.port` set, you will not be able to check the status of the world with the script.
 
 
 ## Message of the Day (MOTD)
