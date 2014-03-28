@@ -13,7 +13,7 @@ Snapshot?
     mscs-client-version=14w11b
     mscs-server-version=14w11b
 
-Currently there is no way to specify the latest snapshot version.
+Currently there is no way to specify the latest snapshot version. You can just keep updating the client and server version number in `server.properties`, stop the server, then start it again.
 
 ## Custom Java parameters
 Do you want a crazy Java command? You can do it with `mscs-server-command`!
