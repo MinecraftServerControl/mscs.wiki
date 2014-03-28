@@ -1,15 +1,17 @@
 # Minecraft Server Control Script
 A powerful command-line control script for Linux-powered Minecraft servers.
 
+
+
 ## Index
-* [Features](https://github.com/sandain/MinecraftServerControlScript/wiki#features)
-* [Installation](https://github.com/sandain/MinecraftServerControlScript/wiki#installation)
-* [Usage](https://github.com/sandain/MinecraftServerControlScript/wiki#usage)
-* [Message Of The Day](https://github.com/sandain/MinecraftServerControlScript/wiki#message-of-the-day-motd)
-* [Server Customization](https://github.com/sandain/MinecraftServerControlScript/wiki#server-customization)
-* [Lib Notify](https://github.com/sandain/MinecraftServerControlScript/wiki#lib-notify)
-* [Issues](https://github.com/sandain/MinecraftServerControlScript/wiki#issues)
-* [License](https://github.com/sandain/MinecraftServerControlScript/wiki#license)
+* [Features](#features)
+* [Installation](#installation)
+* [Usage](#usage)
+* [Message Of The Day](#message-of-the-day-motd)
+* [Server Customization](#server-customization)
+* [Lib Notify](#lib-notify)
+* [Issues](#issues)
+* [License](#license)
 
 
 
@@ -44,7 +46,6 @@ This can all be done automatically with the included Makefile in Debian and
 Ubuntu like environments by running:
 
     sudo make install
-
 
 It can also be accomplished manually with the following commands:
 
@@ -87,6 +88,7 @@ Repositories for automatic installation are also available:
 * [RHEL/CentOS/Fedora](http://overviewer.org/rpms/info)
 
 
+
 ### Firewall / NAT
 If you have a firewall installed on your computer, or a router using NAT installed in your network, you will need to route some ports to your server.<br>
 Instructions on how to accomplish this are beyond the scope of this page, but here are some things you will need to know:
@@ -95,6 +97,7 @@ Instructions on how to accomplish this are beyond the scope of this page, but he
 * If you wish to run multiple world servers using this script, you will want to open a range of ports (for example 25565 - 25575).
 
 See the [iptables.rules](https://github.com/sandain/MinecraftServerControlScript/blob/master/iptables.rules) file for a very basic set of rules that you can use with the Iptables filewall.
+
 
 
 ## Usage
@@ -116,6 +119,7 @@ You can also add this line to your `~/.bash_aliases` for ease of use
 This way, you can just use
 
     minecraft <option>
+
 
 
 ### Options
@@ -207,6 +211,7 @@ ie.
     /etc/inid.d/minecraft_server send alpha say Hello world!
 
 
+
 ### Import Existing Worlds
 You just need to create a new directory in the worlds folder for the world you wish to import.
 Suppose the world you wish to import is called `alpha`, you would create a new folder in
@@ -232,16 +237,19 @@ You can just copy your world into the worlds directory:
 Make sure you check `server-port` and `query.port` in `server.properties` to make sure it does not overlap with other servers created by the MSCS script. Also ensure that `enable-query` is set to `true`.  If you do not have `enable-query` and a `query.port` set, you will not be able to check the status of the world with the script.
 
 
+
 ## Message of the Day (MOTD)
 To whisper a message of the day to users as they log into the world, you can add a file called `motd.txt` to the `/home/minecraft` directory.
 
 You can also specify a per-world message of the day by making a ``<worldname>`.motd` file in the `/home/minecraft/worlds` directory.
 
 
+
 ### Global MOTD
 This MOTD file will be wispered to anyone on all worlds.
 
     editor /home/minecraft/motd.txt
+
 
 
 ### World Specific MOTD
@@ -272,6 +280,7 @@ To add colors to your Help or MOTD files, insert the following color codes into 
     §f - white
 
 
+
 ### Example motd.txt:
 
     §fWelcome to Minecraft!
@@ -280,9 +289,9 @@ To add colors to your Help or MOTD files, insert the following color codes into 
 
 
 
-##Server Customization
+## Server Customization
 The server settings for each world can be customized by adding certain
-key/value pairs to the world's server.properties file.
+key/value pairs to the world's `server.properties` file.
 
 The following keys are available:
 
@@ -338,6 +347,9 @@ The following example key/value pairs will use the latest CraftBukkit recommende
     mscs-server-args=
     mscs-initial-memory=128M
     mscs-maximum-memory=2048M
+
+
+More custom [server.properties](wiki/Server.properties-Examples) examples can be found [here](wiki/Server.properties-Examples)
 
 
 ## Lib Notify
