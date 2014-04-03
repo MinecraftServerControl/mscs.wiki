@@ -2,7 +2,7 @@ Here are some custom server.properties setting examples for the Minecraft Server
 
 If you want the custom settings before your world is created, be sure to edit `server.properties` after you create a new world and before you start it for the first time.
 
-## Specific Minecraft Version
+### Specific Minecraft Version
 The version must exist in `https://s3.amazonaws.com/Minecraft.Download/versions/versions.json`
 
     mscs-client-version=1.6.4
@@ -15,6 +15,7 @@ The version must exist in `https://s3.amazonaws.com/Minecraft.Download/versions/
     mscs-server-version=14w11b
 
 ### Latest Snapshot Version
+
     mscs-version-type=snapshot
 
 
