@@ -351,7 +351,7 @@ The following example key/value pairs will use the latest CraftBukkit recommende
     mscs-maximum-memory=2048M
 
 
-More custom [server.properties](wiki/Server.properties-Examples) examples can be found [here](wiki/Server.properties-Examples)
+More custom `server.properties` examples can be found [here](wiki/Server.properties-Examples)
 
 
 ## Lib Notify
