@@ -10,12 +10,12 @@ The version must exist in `https://s3.amazonaws.com/Minecraft.Download/versions/
 
 ## Specific Snapshot Version
 
-    mscs-version=type=snapshot
+    mscs-version-type=snapshot
     mscs-client-version=14w11b
     mscs-server-version=14w11b
 
 ## Latest Snapshot Version
-    mscs-version=type=snapshot
+    mscs-version-type=snapshot
     mscs-client-version=$CURRENT_VERSION
     mscs-server-version=$CURRENT_VERSION
 
