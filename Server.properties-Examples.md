@@ -95,4 +95,4 @@ You can monitor the server startup with
 
     /etc/init.d/minecraft_server console bteam
 
-Once you are done watching the server boot up, you can press <Ctrl-D> to detach.
+Once you are done watching the server boot up, you can press `<Ctrl-D>` to detach.
