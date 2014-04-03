@@ -8,12 +8,17 @@ The version must exist in `https://s3.amazonaws.com/Minecraft.Download/versions/
     mscs-client-version=1.6.4
     mscs-server-version=1.6.4
 
-Snapshot?
+## Specific Snapshot Version
 
+    mscs-version=type=snapshot
     mscs-client-version=14w11b
     mscs-server-version=14w11b
 
-Currently there is no way to specify the latest snapshot version. You can just keep updating the client and server version number in `server.properties`, stop the server, then start it again.
+## Latest Snapshot Version
+    mscs-version=type=snapshot
+    mscs-client-version=$CURRENT_VERSION
+    mscs-server-version=$CURRENT_VERSION
+
 
 ## Custom Java parameters
 Do you want a crazy Java command? You can do it with `mscs-server-command`!
