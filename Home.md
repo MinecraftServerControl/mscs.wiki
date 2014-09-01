@@ -237,58 +237,6 @@ You can just copy your world into the worlds directory:
 Make sure you check `server-port` and `query.port` in `server.properties` to make sure it does not overlap with other servers created by the MSCS script. Also ensure that `enable-query` is set to `true`.  If you do not have `enable-query` and a `query.port` set, you will not be able to check the status of the world with the script.
 
 
-
-## Message of the Day (MOTD)
-To whisper a message of the day to users as they log into the world, you can add a file called `motd.txt` to the `/home/minecraft` directory.
-
-You can also specify a per-world message of the day by making a ``<worldname>`.motd` file in the `/home/minecraft/worlds` directory.
-
-
-
-### Global MOTD
-This MOTD file will be wispered to anyone on all worlds.
-
-    editor /home/minecraft/motd.txt
-
-
-
-### World Specific MOTD
-This MOTD file will be whispered to anyone on the 'alpha' world.
-
-    editor /home/minecraft/worlds/alpha.motd
-
-
-
-### Colors
-To add colors to your Help or MOTD files, insert the following color codes into your text:
-
-    §0 - black
-    §1 - blue
-    §2 - deep green
-    §3 - aqua
-    §4 - deep red
-    §5 - purple
-    §6 - gold
-    §7 - gray
-    §8 - dark gray
-    §9 - light blue
-    §a - green
-    §b - teal
-    §c - red
-    §d - magenta
-    §e - yellow
-    §f - white
-
-
-
-### Example motd.txt:
-
-    §fWelcome to Minecraft!
-    §fToday's theme is §4red§f.
-    §fLook out for those §2creepers§f!
-
-
-
 ## Server Customization
 The server settings for each world can be customized by adding certain
 key/value pairs to the world's `server.properties` file.
@@ -352,29 +300,6 @@ The following example key/value pairs will use the latest CraftBukkit recommende
 
 
 More custom `server.properties` examples can be found [here](wiki/Server.properties-Examples)
-
-
-## Lib Notify
-On systems that support lib notify, you can modify the script to print a message on your desktop of important server events.
-
-First, you need to know the name of the display you want to route the messages to. This is usually ":0.0", but it may be something different on your system.
-
-    glxinfo | grep "name of display"
-
-
-If your username is different than the user used for the Minecraft server, replace `$USER_NAME` in `LIBNOTIFY_USER_NAME=$USER_NAME` with the correct username.
-
-Modify the following lines of code in the script.
-
-    ## Lib-notify configuration
-
-    # To use lib-notify to print a message on your desktop of important server events, change the following to a 1.
-    USE_LIBNOTIFY=0
-
-    # The username and display that notifications will be routed to.
-    LIBNOTIFY_USER_NAME=$USER_NAME
-    LIBNOTIFY_DISPLAY=":0.0"
-
 
 
 ## Issues
