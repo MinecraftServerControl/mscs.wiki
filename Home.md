@@ -164,6 +164,9 @@ This way, you can just use
 * status [world]
     * Display the status of the Minecraft world server. Display the status of all world servers by default.
 
+* broadcast [command]
+    * Broadcast a command to all running Minecraft world servers.
+
 * send [world] [command]
     * Send a command to a Minecraft world server.
 
