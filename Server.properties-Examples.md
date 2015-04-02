@@ -1,4 +1,4 @@
-Here are some custom server.properties setting examples for the Minecraft Server Control Script
+Here are some custom `server.properties` setting examples for the Minecraft Server Control Script
 
 If you want the custom settings before your world is created, be sure to edit `server.properties` after you create a new world and before you start it for the first time.
 
@@ -34,7 +34,7 @@ This also works for many of the Tekkit based modpacks. You may need to adjust so
 
 Create the world
 
-    /etc/init.d/minecraft_server create bteam 25565
+    mscs create bteam 25565
 
 You can replace `bteam` with whatever you want  
 Make sure the port `25565` is an unused port
@@ -50,7 +50,7 @@ You can use these settings in case you overwrote or deleted your `server.propert
 
 Change to the world you just created
 
-    cd /home/minecraft/worlds/bteam
+    cd /opt/mscs/worlds/bteam
 
 Rename server.properties to `server.mscs` so we have a back up of these settings
 
@@ -80,7 +80,7 @@ If a setting already exists in `server.properties`, replace it with these
     mscs-initial-memory=2G
     mscs-maximum-memory=3G
     mscs-server-jar=BTeam.jar
-    mscs-server-location=/home/minecraft/worlds/bteam
+    mscs-server-location=/opt/mscs/worlds/bteam
 
     level-name=bteam
     server-port=25565
@@ -88,15 +88,15 @@ If a setting already exists in `server.properties`, replace it with these
     enable-query=true
     query.port=25565
 
-`/home/minecraft/worlds/bteam` is the location of the world you created, be sure to replace `bteam` with the name you used to create the world.
+`/opt/mscs/worlds/bteam` is the location of the world you created, be sure to replace `bteam` with the name you used to create the world.
 
 Start the server
 
-     /etc/init.d/minecraft_server start bteam
+    mscs start bteam
 
 The server should start up and run  
 You can monitor the server startup with
 
-    /etc/init.d/minecraft_server console bteam
+    mscs console bteam
 
 Once you are done watching the server boot up, you can press `<Ctrl-D>` to detach.
