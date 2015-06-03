@@ -26,11 +26,46 @@ Do you want a crazy Java command? You can do it with `mscs-server-command`!
 
 Yes, you can use this command if you want to, but we don't guarantee that it will work or that it will make your server any faster/better/harder/stronger.
 
-## Attack of the B-Team!
-http://www.technicpack.net/attack-of-the-bteam  
-Written for B-Team version 1.0.9c
+## Forge
+Have the forge installer to place all of the needed files into the `/opt/mscs/server/` directory.
 
-This also works for many of the Tekkit based modpacks. You may need to adjust some settings for different modpacks.
+The installer should download the forge server jar to `/opt/mscs/server/forge-x.x-xx.xx.x.xxxx-universal.jar` and a bunch of library files in `/opt/mscs/server/libraries/`.
+
+Now create a new server
+
+    mscs create forge 25565
+
+You can replace `forge` with whatever you want  
+Make sure the port `25565` is an unused port
+
+This will create a new world in the worlds directory as well as a `server.properties` file
+
+Change to the world you just created
+
+    cd /opt/mscs/worlds/forge
+
+Modify the `server.properties` file and add/alter these lines, replacing versions and file paths as needed
+
+    mscs-client-version=1.8.4
+    mscs-server-version=1.8.4
+    mscs-server-jar=forge-1.8-11.14.1.1419-universal.jar
+    mscs-server-url=http://files.minecraftforge.net/maven/net/minecraftforge/forge/1.8-11.14.1.1419/forge-1.8-11.14.1.1419-universal.jar
+
+Start the server
+
+    mscs start forge
+
+The server should start up and run  
+You can monitor the server startup with
+
+    mscs console forge
+
+Once you are done watching the server boot up, you can press `<Ctrl-D>` to detach.
+
+## Technic/Tekkit Pack
+This example was written for "Attack of the B-Team" version 1.0.9c - http://www.technicpack.net/attack-of-the-bteam
+
+This works for many of the Technic/Tekkit based modpacks, although you may need to adjust some settings for different modpacks.
 
 Create the world
 
