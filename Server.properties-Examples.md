@@ -2,6 +2,8 @@ Here are some custom `server.properties` setting examples for the Minecraft Serv
 
 If you want the custom settings before your world is created, be sure to edit `server.properties` after you create a new world and before you start it for the first time.
 
+Be sure to check out the [Server Customization section](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md#server-customization) in the README for a list of all the settings and replacement variables available.
+
 ### Specific Minecraft Version
 The version must exist in `https://s3.amazonaws.com/Minecraft.Download/versions/versions.json`
 
