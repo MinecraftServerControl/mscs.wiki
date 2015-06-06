@@ -69,6 +69,40 @@ You can monitor the server startup with
 
 Once you are done watching the server boot up, you can press `<Ctrl-D>` to detach.
 
+
+## SpigotMC
+
+Installing SpigotMC is very similar to installing Forge.  Change to the `/opt/mscs/server/` directory, download the SpigotMC installer `BuildTools.jar`, and run the installer:
+
+    cd /opt/mscs/server
+    wget https://hub.spigotmc.org/jenkins/job/BuildTools/lastSuccessfulBuild/artifact/target/BuildTools.jar
+    java -jar BuildTools.jar
+
+This will build the `spigot-X.X.X.jar` server file.
+
+Now create a new server
+
+    mscs create spigot 25565
+
+You can replace `spigot` with whatever you want  
+Make sure the port `25565` is an unused port
+
+Change to the world you just created
+
+    cd /opt/mscs/worlds/spigot
+
+Modify the `server.properties` file and add/alter these lines, replacing versions and file paths as needed
+
+    mscs-client-version=1.8.7
+    mscs-server-version=1.8.7
+    mscs-server-jar=spigot-1.8.7.jar
+    mscs-server-url=
+
+Start the server
+
+    mscs start spigot
+
+
 ## Technic/Tekkit Pack
 This example was written for "Attack of the B-Team" version 1.0.9c - http://www.technicpack.net/attack-of-the-bteam
 
