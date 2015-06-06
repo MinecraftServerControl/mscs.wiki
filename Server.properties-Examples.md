@@ -29,9 +29,14 @@ Do you want a crazy Java command? You can do it with `mscs-server-command`!
 Yes, you can use this command if you want to, but we don't guarantee that it will work or that it will make your server any faster/better/harder/stronger.
 
 ## Forge
-Have the forge installer to place all of the needed files into the `/opt/mscs/server/` directory.
 
-The installer should download the forge server jar to `/opt/mscs/server/forge-x.x-xx.xx.x.xxxx-universal.jar` and a bunch of library files in `/opt/mscs/server/libraries/`.
+Forge versions 1.6.2-9.10.0.818 and greater have an easy to use installer that can be used to install all of the needed files to run a Forge server.  To install a version compatible with Minecraft 1.8, run the following as the `minecraft` user:
+
+    cd /opt/mscs/server
+    wget http://files.minecraftforge.net/maven/net/minecraftforge/forge/1.8-11.14.2.1434/forge-1.8-11.14.2.1434-installer.jar 
+    java -jar forge-1.8-11.14.2.1434-installer.jar --installServer
+
+The installer should download the forge server jar to `/opt/mscs/server/forge-1.8-11.14.2.1434-universal.jar` and a bunch of library files in `/opt/mscs/server/libraries/`.
 
 Now create a new server
 
@@ -50,8 +55,8 @@ Modify the `server.properties` file and add/alter these lines, replacing version
 
     mscs-client-version=1.8.4
     mscs-server-version=1.8.4
-    mscs-server-jar=forge-1.8-11.14.1.1419-universal.jar
-    mscs-server-url=http://files.minecraftforge.net/maven/net/minecraftforge/forge/1.8-11.14.1.1419/forge-1.8-11.14.1.1419-universal.jar
+    mscs-server-jar=forge-1.8-11.14.2.1434-universal.jar
+    mscs-server-url=http://files.minecraftforge.net/maven/net/minecraftforge/forge/1.8-11.14.2.1434/forge-1.8-11.14.2.1434-universal.jar
 
 Start the server
 
