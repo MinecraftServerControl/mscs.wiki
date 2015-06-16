@@ -28,6 +28,7 @@ Do you want a crazy Java command? You can do it with `mscs-server-command`!
 
 Yes, you can use this command if you want to, but we don't guarantee that it will work or that it will make your server any faster/better/harder/stronger.
 
+
 ## Forge
 
 Forge versions 1.6.2-9.10.0.818 and greater have an easy to use installer that can be used to install all of the needed files to run a Forge server.  To install a version compatible with Minecraft 1.8, run the following as the `minecraft` user:
@@ -101,6 +102,13 @@ Modify the `server.properties` file and add/alter these lines, replacing version
 Start the server
 
     mscs start spigot
+
+The server should start up and run  
+You can monitor the server startup with
+
+    mscs console spigot
+
+Once you are done watching the server boot up, you can press `<Ctrl-D>` to detach.
 
 
 ## Technic/Tekkit Pack
