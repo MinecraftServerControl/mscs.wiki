@@ -1,6 +1,6 @@
-Here are some custom `server.properties` setting examples for the Minecraft Server Control Script
+Here are some custom `mscs.properties` examples for the Minecraft Server Control Script
 
-If you want the custom settings before your world is created, be sure to edit `server.properties` after you create a new world and before you start it for the first time.
+If you want the custom settings before your world is created, be sure to edit `mscs.properties` after you create a new world and before you start it for the first time.
 
 Be sure to check out the [Server Customization section](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md#server-customization) in the README for a list of all the settings and replacement variables available.
 
@@ -52,7 +52,7 @@ Change to the world you just created
 
     cd /opt/mscs/worlds/forge
 
-Modify the `server.properties` file and add/alter these lines, replacing versions and file paths as needed
+Modify the `mscs.properties` file and add/alter these lines, replacing versions and file paths as needed
 
     mscs-client-version=1.8.4
     mscs-server-version=1.8.4
@@ -92,7 +92,7 @@ Change to the world you just created
 
     cd /opt/mscs/worlds/spigot
 
-Modify the `server.properties` file and add/alter these lines, replacing versions and file paths as needed
+Modify the `mscs.properties` file and add/alter these lines, replacing versions and file paths as needed
 
     mscs-client-version=1.8.7
     mscs-server-version=1.8.7
@@ -124,7 +124,7 @@ You can replace `bteam` with whatever you want
 Make sure the port `25565` is an unused port
 
 This will create a new world in the worlds directory as well as a `server.properties` file  
-You can use these settings in case you overwrote or deleted your `server.properties`
+You can use these example settings in case you overwrote or deleted your `server.properties`
 
     level-name=bteam
     server-port=25565
@@ -136,9 +136,9 @@ Change to the world you just created
 
     cd /opt/mscs/worlds/bteam
 
-Rename server.properties to `server.mscs` so we have a back up of these settings
+Rename `server.properties` to `server.properties.bak` so we have a back up of these settings
 
-    mv server.properties server.mscs
+    mv server.properties server.properties.bak
 
 Download the mod pack to the world directory
 
@@ -149,22 +149,24 @@ Unzip the mod pack
     unzip <current_version>.zip
 
 While unzipping, it may ask you to overwrite `server.properties`  
-If you first renamed `server.properties` to `server.mscs` it should not ask you this
+If you first renamed `server.properties` to `server.properties.bak` it should not ask you this
 
 Move or remove the zip
 
     mv <current_version>.zip /path/to/final/location/
-
     rm <current_version>.zip
 
-Insert these into `server.properties`  
-If a setting already exists in `server.properties`, replace it with these
+Insert these into `mscs.properties`  
+If a setting already exists in `mscs.properties`, replace it with these
 
     mscs-client-version=1.6.4
     mscs-initial-memory=2G
     mscs-maximum-memory=3G
     mscs-server-jar=BTeam.jar
     mscs-server-location=/opt/mscs/worlds/bteam
+
+Merge the settings from `server.properties.bak` into the `server.properties` file from the Technic pack.  
+You should replace any setting from Technic's `server.properties` with the setting found in your backup `server.properties.bak`
 
     level-name=bteam
     server-port=25565
