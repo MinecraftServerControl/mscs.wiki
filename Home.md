@@ -11,4 +11,4 @@ A powerful command-line control script for Linux-powered Minecraft servers.
 
 ## Wiki
 * [[Backup and Restore]]
-* [[Server.properties Examples]]
+* [[Server Customization Examples]]
