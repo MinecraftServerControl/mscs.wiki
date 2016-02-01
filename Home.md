@@ -6,11 +6,11 @@
 <p align="center">
   <a href="http://www.minecraftforum.net/forums/support/server-support/server-administration/1894314-multi-world-linux-minecraft-server-control-script" target="_blank">
   <img src="http://imgur.com/TeaZks6.png?raw=true" 
-    alt="documentation"/>
+    alt="support"/>
   </a>
   <a href="" target="_blank">
   <img src="http://imgur.com/H3Pfi6i.png?raw=true" 
-    alt="support"/>
+    alt="documentation"/>
   </a>
 </p>
 
