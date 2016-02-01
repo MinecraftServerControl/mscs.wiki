@@ -3,18 +3,8 @@
 </p> 
 
 
-<p align="center">
-  <a href="http://www.minecraftforum.net/forums/support/server-support/server-administration/1894314-multi-world-linux-minecraft-server-control-script" target="_blank">
-  <img src="http://imgur.com/TeaZks6.png?raw=true" 
-    alt="support"/>
-  </a>
-  <a href="" target="_blank">
-  <img src="http://imgur.com/H3Pfi6i.png?raw=true" 
-    alt="documentation"/>
-  </a>
-</p>
-
-<!-- http://imgur.com/UYodzDg -->
+###Use the navigation to the right to select an appropriate wiki page. 
+Otherwise, choose from the options below:
 
 ## Documentation
 * [README](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md)
