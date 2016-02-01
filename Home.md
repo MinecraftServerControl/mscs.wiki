@@ -9,7 +9,7 @@
   [<img src="http://imgur.com/TeaZks6.png">](http://google.com.au) />
 </p> 
 
-[<img src="http://imgur.com/TeaZks6.png">](http://google.com.au/)
+<center>[<img src="http://imgur.com/TeaZks6.png">](http://google.com.au/)</center>
 
 ## Documentation
 * [README](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md)
