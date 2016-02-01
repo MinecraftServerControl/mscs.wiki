@@ -2,7 +2,9 @@
   <img src="http://i.imgur.com/fUM7Ne8.png" />
 </p> 
 
-
+<p align="center">
+  <img src="http://imgur.com/H3Pfi6i.png" />
+</p> 
 
 ## Documentation
 * [README](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md)
