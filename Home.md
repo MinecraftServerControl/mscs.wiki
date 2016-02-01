@@ -4,11 +4,11 @@
 
 
 <p align="center">
-  <a href="http://imgur.com/TeaZks6.png" target="_blank">
+  <a href="http://www.minecraftforum.net/forums/support/server-support/server-administration/1894314-multi-world-linux-minecraft-server-control-script" target="_blank">
   <img src="http://imgur.com/TeaZks6.png?raw=true" 
     alt="documentation"/>
   </a>
-  <a href="http://www.minecraftforum.net/forums/support/server-support/server-administration/1894314-multi-world-linux-minecraft-server-control-script" target="_blank">
+  <a href="" target="_blank">
   <img src="http://imgur.com/H3Pfi6i.png?raw=true" 
     alt="support"/>
   </a>
