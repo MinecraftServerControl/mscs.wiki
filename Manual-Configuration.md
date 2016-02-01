@@ -1,4 +1,4 @@
-#Manual Configuration
+
 ####If the automatic configuration didn't work, follow the instructions below to configure MSCS manually.
 To get your server to run the script on startup, and cleanly down the server
 on shutdown, the `mscs` script must be copied to `/usr/local/bin/`,
