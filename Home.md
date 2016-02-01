@@ -5,8 +5,8 @@
 ***
 
 <p align="center">
-  <img src="http://imgur.com/H3Pfi6i.png" />
-  <img src="http://imgur.com/TeaZks6.png" />
+  [<img src="http://imgur.com/H3Pfi6i.png" (http://google.com) />
+  [<img src="http://imgur.com/TeaZks6.png">](http://google.com.au) />
 </p> 
 
 [<img src="http://imgur.com/TeaZks6.png">](http://google.com.au/)
