@@ -5,11 +5,8 @@
 ***
 
 <p align="center">
-  [<img src="http://imgur.com/H3Pfi6i.png" (http://google.com) />
-  [<img src="http://imgur.com/TeaZks6.png">](http://google.com.au) />
+[<img src="http://www.google.com.au/images/nav_logo7.png">](http://google.com.au/)
 </p> 
-
-<center>[<img src="http://imgur.com/TeaZks6.png">](http://google.com.au/)</center>
 
 ## Documentation
 * [README](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md)
