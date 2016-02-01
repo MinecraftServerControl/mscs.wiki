@@ -9,7 +9,7 @@
   <img src="http://imgur.com/TeaZks6.png" />
 </p> 
 
-
+[<img src="http://www.google.com.au/images/nav_logo7.png">](http://google.com.au/)
 
 ## Documentation
 * [README](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md)
