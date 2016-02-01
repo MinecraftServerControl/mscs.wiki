@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="http://i.imgur.com/fUM7Ne8.png" />
+  <img src="http://imgur.com/xq6yPTv.png" />
 </p> 
 
-***
+
 <p align="center">
   <a href="http://imgur.com/TeaZks6.png" target="_blank">
   <img src="http://imgur.com/TeaZks6.png?raw=true" 
@@ -12,11 +12,9 @@
   <img src="http://imgur.com/H3Pfi6i.png?raw=true" 
     alt="support"/>
   </a>
-  <a href="http://imgur.com/UYodzDg" target="_blank">
-  <img src="http://imgur.com/UYodzDg.png?raw=true" 
-    alt="wiki index"/>
-  </a>
 </p>
+
+<!-- http://imgur.com/UYodzDg -->
 
 ## Documentation
 * [README](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md)
