@@ -3,12 +3,6 @@
 </p> 
 
 ***
-<p align="center">
-  <img src="http://i.imgur.com/fUM7Ne8.png" />
-<br>
-   <a href="http://www.yahoo.com">Documentation</a>
-</p> 
-
 
 ## Documentation
 * [README](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md)
