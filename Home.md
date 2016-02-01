@@ -4,9 +4,6 @@
 
 ***
 
-<p align="center">
-[<img src="http://www.google.com.au/images/nav_logo7.png">](http://google.com.au/)
-</p> 
 
 ## Documentation
 * [README](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md)
