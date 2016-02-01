@@ -13,7 +13,7 @@
     alt="support"/>
   </a>
   <a href="http://imgur.com/UYodzDg" target="_blank">
-  <img src="http://imgur.com/UYodzDg?raw=true" 
+  <img src="http://imgur.com/UYodzDg.png?raw=true" 
     alt="wiki index"/>
   </a>
 </p>
