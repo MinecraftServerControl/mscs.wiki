@@ -3,6 +3,20 @@
 </p> 
 
 ***
+<p align="center">
+  <a href="http://imgur.com/TeaZks6.png" target="_blank">
+  <img src="http://imgur.com/TeaZks6.png?raw=true" 
+    alt="documentation"/>
+  </a>
+  <a href="http://imgur.com/TeaZks6.png" target="_blank">
+  <img src="http://imgur.com/H3Pfi6i.png?raw=true" 
+    alt="support"/>
+  </a>
+  <a href="http://imgur.com/UYodzDg" target="_blank">
+  <img src="http://imgur.com/UYodzDg?raw=true" 
+    alt="wiki index"/>
+  </a>
+</p>
 
 ## Documentation
 * [README](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md)
