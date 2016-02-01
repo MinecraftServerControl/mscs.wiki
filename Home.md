@@ -1,9 +1,7 @@
 <p align="center">
   <img src="http://i.imgur.com/fUM7Ne8.png" />
 </p> 
-<p align="center">/>
-
-</p>
+[!{% img center google.com %}](http://i.imgur.com/fUM7Ne8.png)
 
 
 
