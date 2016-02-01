@@ -4,6 +4,8 @@
 <p align="center">
 ![](http://imgur.com/BFyAY58.png)
 ![](http://imgur.com/BFyAY58.png)
+![](http://imgur.com/BFyAY58.png)
+</p>
 
 ## Documentation
 * [README](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md)
