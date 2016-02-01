@@ -7,7 +7,7 @@
   <img src="http://imgur.com/TeaZks6.png" />
 </p> 
 
-![My image](http://imgur.com/TeaZks6.png)
+<a href="google.com"><img src="http://imgur.com/TeaZks6.png"></a> 
 
 ## Documentation
 * [README](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md)
