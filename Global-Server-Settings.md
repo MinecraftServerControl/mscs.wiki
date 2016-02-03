@@ -1,6 +1,6 @@
-Copy/paste the following into the newly created `mscs.conf` or `mscs` file (the extension depends on where you put the file; see the [README](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md#adjusting-global-server-settings)).
+Copy/paste the following into a newly created `mscs.conf` or `mscs` file. The file location and extension is specified in the [README](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md#adjusting-global-server-settings). You only need to copy the lines you want to edit, the mscs script will use defaults for the lines you leave out.
 
-````
+````shell
 # Global Server Configuration
 # ---------------------------------------------------------------------------
 
@@ -150,11 +150,4 @@ OVERVIEWER_BIN=$(which overviewer.py)
 OVERVIEWER_URL="http://overviewer.org"
 MAPS_URL="http://minecraft.server.com/maps"
 MAPS_LOCATION="$LOCATION/maps"
-
-# Do additional overrides if the default file exists.
-# Override the default values if the default file exists.
-[ -r "$MSCS_DEFAULTS" ] && . "$MSCS_DEFAULTS"
-
-# Override with command-line location option.
-[ -n "$LOCATION_CL" ] && LOCATION="$LOCATION_CL"
 ````
