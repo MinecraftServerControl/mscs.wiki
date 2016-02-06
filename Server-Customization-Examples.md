@@ -4,22 +4,21 @@ If you want the custom settings before your world is created, be sure to edit `m
 
 Be sure to check out the [Server Customization section](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md#server-customization) in the README for a list of all the settings and replacement variables available.
 
-### Specific Minecraft Version
+## Specific Minecraft Version
 The version must exist in [versions.json](https://s3.amazonaws.com/Minecraft.Download/versions/versions.json).
 
     mscs-client-version=1.6.4
     mscs-server-version=1.6.4
 
-### Specific Snapshot Version
+## Specific Snapshot Version
 
     mscs-version-type=snapshot
     mscs-client-version=14w11b
     mscs-server-version=14w11b
 
-### Latest Snapshot Version
+## Latest Snapshot Version
 
     mscs-version-type=snapshot
-
 
 ## Custom Java parameters
 Do you want a crazy Java command? You can do it with `mscs-server-command`!
@@ -27,7 +26,6 @@ Do you want a crazy Java command? You can do it with `mscs-server-command`!
     mscs-server-command=$JAVA -Xms$INITIAL_MEMORY -Xmx$MAXIMUM_MEMORY -Xincgc -XX\:NewRatio\=3 -XX\:+UseThreadPriorities -XX\:CMSFullGCsBeforeCompaction\=1 -XX\:SoftRefLRUPolicyMSPerMB\=2048 -XX\:+CMSParallelRemarkEnabled -XX\:+UseParNewGC -XX\:+UseAdaptiveSizePolicy -XX\:+DisableExplicitGC -Xnoclassgc -oss4M -ss4M -XX\:+UseFastAccessorMethods -XX\:CMSInitiatingOccupancyFraction\=90 -XX\:+UseConcMarkSweepGC -XX\:UseSSE\=4 -XX\:+UseCMSCompactAtFullCollection -XX\:ParallelGCThreads\=8 -XX\:+AggressiveOpts -Djava.awt.headless\=true -jar $SERVER_LOCATION/$SERVER_JAR $SERVER_ARGS
 
 Yes, you can use this command if you want to, but we don't guarantee that it will work or that it will make your server any faster/better/harder/stronger.
-
 
 ## Forge
 
@@ -69,7 +67,6 @@ You can monitor the server startup with
     mscs console forge
 
 Once you are done watching the server boot up, you can press `<Ctrl-D>` to detach.
-
 
 ## SpigotMC
 
