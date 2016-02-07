@@ -189,7 +189,7 @@ Now we can edit the `eula.txt` file for both worlds:
     editor /opt/mscs/worlds/alpha/eula.txt
     editor /opt/mscs/worlds/beta/eula.txt
 
-BungeeCord requires that the world servers be in offline mode.  But don't worry, BungeeCord handles authentication as long as the `online_mode` is set to `true` in the `config.yml` file like the example above.  To do this, edit the `server.properties` file for the `alpha` and `beta` worlds and change the values of `online-mode` in both files to `false`.
+BungeeCord requires that the world servers be in offline mode.  But don't worry, BungeeCord handles authentication as long as `online_mode` is set to `true` in the `config.yml` file like the example above.  To do this, edit the `server.properties` file for the `alpha` and `beta` worlds and change the values of `online-mode` in both files to `false`.
 
     editor /opt/mscs/worlds/alpha/server.properties
     editor /opt/mscs/worlds/beta/server.properties
