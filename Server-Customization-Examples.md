@@ -29,7 +29,7 @@ Yes, you can use this command if you want to, but we don't guarantee that it wil
 
 ## Forge
 
-Forge versions 1.6.2-9.10.0.818 and greater have an easy to use installer that can be used to install all of the needed files to run a Forge server.  To install a version compatible with Minecraft 1.8, run the following as the `minecraft` user:
+[Forge](http://www.minecraftforge.net/wiki/) versions 1.6.2-9.10.0.818 and greater have an easy to use installer that can be used to install all of the needed files to run a Forge server.  To install a version compatible with Minecraft 1.8, run the following as the `minecraft` user:
 
     cd /opt/mscs/server
     wget http://files.minecraftforge.net/maven/net/minecraftforge/forge/1.8-11.14.2.1434/forge-1.8-11.14.2.1434-installer.jar 
@@ -70,7 +70,7 @@ Once you are done watching the server boot up, you can press `<Ctrl-D>` to detac
 
 ## SpigotMC
 
-Installing SpigotMC is very similar to installing Forge.  Change to the `/opt/mscs/server/` directory, download the SpigotMC installer `BuildTools.jar`, and run the installer:
+Installing [SpigotMC](https://www.spigotmc.org/wiki/spigot/) is very similar to installing Forge.  Change to the `/opt/mscs/server/` directory, download the SpigotMC installer `BuildTools.jar`, and run the installer:
 
     cd /opt/mscs/server
     wget https://hub.spigotmc.org/jenkins/job/BuildTools/lastSuccessfulBuild/artifact/target/BuildTools.jar
@@ -109,7 +109,7 @@ Once you are done watching the server boot up, you can press `<Ctrl-D>` to detac
 
 ## BungeeCord
 
-BungeeCord is a proxy server that sits between the Minecraft client and server, and allows players on your server to easily transfer between worlds (regardless of whether the word is running on Vanilla, Forge, SpigotMC, etc).  The setup for BungeeCord can be rather complex, to fully understand the configuration options available you should visit the [BungeeCord Configuration Guide](https://www.spigotmc.org/wiki/bungeecord-configuration-guide/).
+[BungeeCord](https://www.spigotmc.org/wiki/bungeecord/) is a proxy server that sits between the Minecraft client and server, and allows players on your server to easily transfer between worlds (regardless of whether the word is running on Vanilla, Forge, SpigotMC, etc).  The setup for BungeeCord can be rather complex, to fully understand the configuration options available you should visit the [BungeeCord Configuration Guide](https://www.spigotmc.org/wiki/bungeecord-configuration-guide/).
 
 Although BungeeCord is not a normal Minecraft server, MSCS is able to control the server as if it were normal with a little work.  Lets start by creating a fake world named `lobby` on the default port of `25565`
 
