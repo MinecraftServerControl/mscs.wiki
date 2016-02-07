@@ -175,7 +175,7 @@ ip_forward: false
 online_mode: true
 ```
 
-Now lets create the two worlds `alpha` and `beta`.  Since both worlds will only be accessed locally by the BungeeCord proxy server, lets use the option `ip` argument for the MSCS `create` function to limit access to localhost:
+Now lets create the two worlds `alpha` and `beta`.  Since both worlds will only be accessed locally by the BungeeCord proxy server, lets use the optional `ip` argument for the MSCS `create` function to limit access to localhost:
 
     mscs create alpha 25566 127.0.0.1
     mscs create beta 25567 127.0.0.1
