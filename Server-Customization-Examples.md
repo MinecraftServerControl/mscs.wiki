@@ -21,7 +21,7 @@ The version must exist in [versions.json](https://s3.amazonaws.com/Minecraft.Dow
     mscs-version-type=snapshot
 
 ## Custom Java parameters
-Do you want a crazy Java command? You can do it with `mscs-server-command`!
+Do you want a crazy Java command? You can do it with `mscs-server-command`:
 
     mscs-server-command=$JAVA -Xms$INITIAL_MEMORY -Xmx$MAXIMUM_MEMORY -Xincgc -XX\:NewRatio\=3 -XX\:+UseThreadPriorities -XX\:CMSFullGCsBeforeCompaction\=1 -XX\:SoftRefLRUPolicyMSPerMB\=2048 -XX\:+CMSParallelRemarkEnabled -XX\:+UseParNewGC -XX\:+UseAdaptiveSizePolicy -XX\:+DisableExplicitGC -Xnoclassgc -oss4M -ss4M -XX\:+UseFastAccessorMethods -XX\:CMSInitiatingOccupancyFraction\=90 -XX\:+UseConcMarkSweepGC -XX\:UseSSE\=4 -XX\:+UseCMSCompactAtFullCollection -XX\:ParallelGCThreads\=8 -XX\:+AggressiveOpts -Djava.awt.headless\=true -jar $SERVER_LOCATION/$SERVER_JAR $SERVER_ARGS
 
@@ -37,32 +37,32 @@ Forge versions 1.6.2-9.10.0.818 and greater have an easy to use installer that c
 
 The installer should download the forge server jar to `/opt/mscs/server/forge-1.8-11.14.2.1434-universal.jar` and a bunch of library files in `/opt/mscs/server/libraries/`.
 
-Now create a new server
+Now create a new server:
 
     mscs create forge 25565
 
 You can replace `forge` with whatever you want  
 Make sure the port `25565` is an unused port
 
-This will create a new world in the worlds directory as well as a `server.properties` file
+This will create a new world in the worlds directory as well as a `server.properties` file:
 
-Change to the world you just created
+Change to the world you just created:
 
     cd /opt/mscs/worlds/forge
 
-Modify the `mscs.properties` file and add/alter these lines, replacing versions and file paths as needed
+Modify the `mscs.properties` file and add/alter these lines, replacing versions and file paths as needed:
 
     mscs-client-version=1.8.4
     mscs-server-version=1.8.4
     mscs-server-jar=forge-1.8-11.14.2.1434-universal.jar
     mscs-server-url=http://files.minecraftforge.net/maven/net/minecraftforge/forge/1.8-11.14.2.1434/forge-1.8-11.14.2.1434-universal.jar
 
-Start the server
+Start the server:
 
     mscs start forge
 
 The server should start up and run  
-You can monitor the server startup with
+You can monitor the server startup with:
 
     mscs console forge
 
@@ -78,25 +78,25 @@ Installing SpigotMC is very similar to installing Forge.  Change to the `/opt/ms
 
 This will build the `spigot-X.X.X.jar` server file.
 
-Now create a new server
+Now create a new server:
 
     mscs create spigot 25565
 
 You can replace `spigot` with whatever you want  
 Make sure the port `25565` is an unused port
 
-Change to the world you just created
+Change to the world you just created:
 
     cd /opt/mscs/worlds/spigot
 
-Modify the `mscs.properties` file and add/alter these lines, replacing versions and file paths as needed
+Modify the `mscs.properties` file and add/alter these lines, replacing versions and file paths as needed:
 
     mscs-client-version=1.8.7
     mscs-server-version=1.8.7
     mscs-server-jar=spigot-1.8.7.jar
     mscs-server-url=
 
-Start the server
+Start the server:
 
     mscs start spigot
 
@@ -107,13 +107,104 @@ You can monitor the server startup with
 
 Once you are done watching the server boot up, you can press `<Ctrl-D>` to detach.
 
+## BungeeCord
+
+BungeeCord is a proxy server that sits between the Minecraft client and server, and allows players on your server to easily transfer between worlds.  The setup for BungeeCord can be rather complex, to fully understand the configuration options available you should visit the [BungeeCord Configuration Guide](https://www.spigotmc.org/wiki/bungeecord-configuration-guide/).
+
+Although BungeeCord is not a normal Minecraft server, MSCS is able to control the server as if it were normal with a little work.  Lets start by creating a fake world named `lobby` on the default port of `25565`
+
+    mscs create lobby 25565
+
+Change to the world you just created
+
+    cd /opt/mscs/worlds/lobby
+
+
+Since the MSCS `create` function automatically creates a file named `server.properties` that we don't need for this server, lets delete it.
+
+    rm server.properties
+
+Now, modify the `mscs.properties` file and add/alter these lines:
+
+    mscs-enabled=true
+    mscs-server-jar=BungeeCord.jar
+    mscs-server-url=http://ci.md-5.net/job/BungeeCord/lastSuccessfulBuild/artifact/bootstrap/target/BungeeCord.jar
+
+Now we need to create a `config.yml` file that will work for two worlds that we will name `alpha` and `beta` on ports `25566` and `25567` respectively.  Note, change the name of the admin from `sandain` to your Minecraft player name.
+```
+groups:
+  sandain:
+  - admin
+disabled_commands:
+- disabledcommandhere
+player_limit: -1
+permissions:
+  default:
+  - bungeecord.command.server
+  - bungeecord.command.list
+  admin:
+  - bungeecord.command.alert
+  - bungeecord.command.end
+  - bungeecord.command.ip
+  - bungeecord.command.reload
+listeners:
+- max_players: 20
+  fallback_server: alpha
+  host: 0.0.0.0:25565
+  bind_local_address: true
+  ping_passthrough: false
+  tab_list: GLOBAL_PING
+  default_server: alpha
+  tab_size: 20
+  force_default_server: false
+  motd: 'Message of the day'
+  query_enabled: true
+  query_port: 25565
+timeout: 30000
+connection_throttle: 4000
+servers:
+  alpha:
+    address: localhost:25566
+    restricted: false
+    motd: '&1Alpha MOTD'
+  beta:
+    address: localhost:25567
+    restricted: false
+    motd: '&2Beta MOTD'
+ip_forward: false
+online_mode: true
+```
+
+Now lets create the two worlds `alpha` and `beta`.  Since both worlds will only be accessed locally by the BungeeCord proxy server, lets use the option `ip` argument for the MSCS `create` function to limit access to localhost:
+
+    mscs create alpha 25566 127.0.0.1
+    mscs create beta 25567 127.0.0.1
+
+Allow the world servers to set themselves up.  Note, unless you have already accepted the EULA for each world, the worlds won't actually start.
+
+    mscs start
+
+Now we can edit the `eula.txt` file for both worlds:
+
+    editor /opt/mscs/worlds/alpha/eula.txt
+    editor /opt/mscs/worlds/beta/eula.txt
+
+BungeeCord requires that the world servers be in offline mode.  But don't worry, BungeeCord handles authentication as long as the `online_mode` is set to `true` in the `config.yml` file like the example above.  To do this, edit the `server.properties` file for the `alpha` and `beta` worlds and change the values of `online-mode` in both files to `false`.
+
+    editor /opt/mscs/worlds/alpha/server.properties
+    editor /opt/mscs/worlds/beta/server.properties
+
+Finally, if everything is correctly setup, we can start the world servers:
+
+    mscs start
+
 
 ## Technic/Tekkit Pack
 This example was written for "Attack of the B-Team" version 1.0.9c - http://www.technicpack.net/attack-of-the-bteam
 
 This works for many of the Technic/Tekkit based modpacks, although you may need to adjust some settings for different modpacks.
 
-Create the world
+Create the world:
 
     mscs create bteam 25565
 
