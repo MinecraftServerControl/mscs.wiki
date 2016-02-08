@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="http://imgur.com/xq6yPTv.png" />
+</p> 
+
 Copy/paste the following into a newly created `mscs.conf` or `mscs` file. The file location and extension is specified in the [README](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md#adjusting-global-server-settings). You only need to copy the lines you want to edit, the mscs script will use defaults for the lines you leave out.
 
 ````shell
