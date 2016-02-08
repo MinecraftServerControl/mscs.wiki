@@ -4,6 +4,17 @@ If you want the custom settings before your world is created, be sure to edit `m
 
 Be sure to check out the [Adjusting World Properties section](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md#adjusting-world-properties) in the README for a list of all the settings and replacement variables available.
 
+# Index
+* [Specific Minecraft Version](#specific-minecraft-version)
+  * [Use a specific Release version](#use-a-specific-release-version)
+  * [Use a specific Snapshot version](#use-a-specific-snapshot-version)
+  * [Use the latest Snapshot version](#use-the-latest-snapshot-version)
+* [Custom Java parameters](#custom-java-parameters)
+* [Forge](#forge)
+* [SpigotMC](#spigotmc)
+* [BungeeCord](#bungeecord)
+* [Technic/Tekkit Pack](#technictekkit-pack)
+
 ## Specific Minecraft Version
 The version must exist in [versions.json](https://s3.amazonaws.com/Minecraft.Download/versions/versions.json).
 
