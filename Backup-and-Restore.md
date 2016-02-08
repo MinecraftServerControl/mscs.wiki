@@ -1,4 +1,15 @@
-## Introduction
+<p align="center">
+  <img src="http://imgur.com/xq6yPTv.png" />
+</p> 
+
+# Index
+* [Overview](#overview)
+* [Using Backup](#using-backup)
+  * [Using crontab](#using-crontab)
+* [Restoring From a Backup](#restoring-from-a-backup)
+
+
+## Overview
 
 The MinecraftServerControlScript uses rdiff-backup to backup all of the Minecraft world servers and their data.
 
