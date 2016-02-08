@@ -7,16 +7,18 @@ Be sure to check out the [Adjusting World Properties section](https://github.com
 ## Specific Minecraft Version
 The version must exist in [versions.json](https://s3.amazonaws.com/Minecraft.Download/versions/versions.json).
 
+### Use a specific Release version
+
     mscs-client-version=1.6.4
     mscs-server-version=1.6.4
 
-## Specific Snapshot Version
+### Use a specific Snapshot version
 
     mscs-version-type=snapshot
     mscs-client-version=14w11b
     mscs-server-version=14w11b
 
-## Latest Snapshot Version
+### use the latest Snapshot version
 
     mscs-version-type=snapshot
 
