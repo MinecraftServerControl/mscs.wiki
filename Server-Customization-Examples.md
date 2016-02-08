@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="http://imgur.com/xq6yPTv.png" />
+</p> 
+
 # Index
 * [Overview](#overview)
 * [Specific Minecraft Version](#specific-minecraft-version)
