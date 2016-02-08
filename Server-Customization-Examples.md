@@ -18,9 +18,10 @@ The version must exist in [versions.json](https://s3.amazonaws.com/Minecraft.Dow
     mscs-client-version=14w11b
     mscs-server-version=14w11b
 
-### use the latest Snapshot version
+### Use the latest Snapshot version
 
     mscs-version-type=snapshot
+
 
 ## Custom Java parameters
 Do you want a crazy Java command? You can do it with `mscs-server-command`:
