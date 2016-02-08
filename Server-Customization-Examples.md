@@ -1,10 +1,5 @@
-Here are some custom `mscs.properties` examples for the Minecraft Server Control Script
-
-If you want the custom settings before your world is created, be sure to edit `mscs.properties` after you create a new world and before you start it for the first time.
-
-Be sure to check out the [Adjusting World Properties section](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md#adjusting-world-properties) in the README for a list of all the settings and replacement variables available.
-
 # Index
+* [Overview](#overview)
 * [Specific Minecraft Version](#specific-minecraft-version)
   * [Use a specific Release version](#use-a-specific-release-version)
   * [Use a specific Snapshot version](#use-a-specific-snapshot-version)
@@ -14,6 +9,15 @@ Be sure to check out the [Adjusting World Properties section](https://github.com
 * [SpigotMC](#spigotmc)
 * [BungeeCord](#bungeecord)
 * [Technic/Tekkit Pack](#technictekkit-pack)
+
+## Overview
+
+Here are some custom `mscs.properties` examples for the Minecraft Server Control Script
+
+If you want the custom settings before your world is created, be sure to edit `mscs.properties` after you create a new world and before you start it for the first time.
+
+Be sure to check out the [Adjusting World Properties section](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md#adjusting-world-properties) in the README for a list of all the settings and replacement variables available.
+
 
 ## Specific Minecraft Version
 The version must exist in [versions.json](https://s3.amazonaws.com/Minecraft.Download/versions/versions.json).
@@ -40,6 +44,7 @@ Do you want a crazy Java command? You can do it with `mscs-server-command`:
     mscs-server-command=$JAVA -Xms$INITIAL_MEMORY -Xmx$MAXIMUM_MEMORY -Xincgc -XX\:NewRatio\=3 -XX\:+UseThreadPriorities -XX\:CMSFullGCsBeforeCompaction\=1 -XX\:SoftRefLRUPolicyMSPerMB\=2048 -XX\:+CMSParallelRemarkEnabled -XX\:+UseParNewGC -XX\:+UseAdaptiveSizePolicy -XX\:+DisableExplicitGC -Xnoclassgc -oss4M -ss4M -XX\:+UseFastAccessorMethods -XX\:CMSInitiatingOccupancyFraction\=90 -XX\:+UseConcMarkSweepGC -XX\:UseSSE\=4 -XX\:+UseCMSCompactAtFullCollection -XX\:ParallelGCThreads\=8 -XX\:+AggressiveOpts -Djava.awt.headless\=true -jar $SERVER_LOCATION/$SERVER_JAR $SERVER_ARGS
 
 Yes, you can use this command if you want to, but we don't guarantee that it will work or that it will make your server any faster/better/harder/stronger.
+
 
 ## Forge
 
@@ -82,6 +87,7 @@ You can monitor the server startup with:
 
 Once you are done watching the server boot up, you can press `<Ctrl-D>` to detach.
 
+
 ## SpigotMC
 
 Installing [SpigotMC](https://www.spigotmc.org/wiki/spigot/) is very similar to installing Forge.  Change to the `/opt/mscs/server/` directory, download the SpigotMC installer `BuildTools.jar`, and run the installer:
@@ -120,6 +126,7 @@ You can monitor the server startup with
     mscs console spigot
 
 Once you are done watching the server boot up, you can press `<Ctrl-D>` to detach.
+
 
 ## BungeeCord
 
