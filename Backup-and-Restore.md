@@ -38,7 +38,7 @@ Run the backup every day at midnight.
     # Minecraft backup worlds
     0 0 * * * mscs backup
 
-For you specific backup needs, do some [research on cron jobs](https://www.google.com/search?q=cron+examples).
+For your specific backup needs, do some [research on cron jobs](https://www.google.com/search?q=cron+examples).
 
 Be sure to adjust `BACKUP_DURATION` in `/etc/default/mscs` to fit your backup needs!
 
