@@ -54,6 +54,7 @@ Yes, you can use this command if you want to, but we don't guarantee that it wil
 
 [Forge](http://www.minecraftforge.net/wiki/) versions 1.6.2-9.10.0.818 and greater have an easy to use installer that can be used to install all of the needed files to run a Forge server.  To install a version compatible with Minecraft 1.8, run the following as the `minecraft` user:
 
+    sudo su minecraft
     cd /opt/mscs/server
     wget http://files.minecraftforge.net/maven/net/minecraftforge/forge/1.8-11.14.2.1434/forge-1.8-11.14.2.1434-installer.jar 
     java -jar forge-1.8-11.14.2.1434-installer.jar --installServer
@@ -64,10 +65,9 @@ Now create a new server:
 
     mscs create forge 25565
 
-You can replace `forge` with whatever you want  
-Make sure the port `25565` is an unused port
+You can replace `forge` with whatever you want.  Make sure the port `25565` is an unused port
 
-This will create a new world in the worlds directory as well as a `server.properties` file:
+This will create a new world in the worlds directory as well as a `mscs.properties` file:
 
 Change to the world you just created:
 
