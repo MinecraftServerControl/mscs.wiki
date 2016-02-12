@@ -5,8 +5,23 @@
 Copy/paste the following into a newly created `mscs.conf` or `mscs` file. The file location and extension is specified in the [README](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md#adjusting-global-server-settings). You only need to copy the lines you want to edit, the mscs script will use defaults for the lines you leave out.
 
 ````shell
-# Global Server Configuration
+# Required Software
 # ---------------------------------------------------------------------------
+
+JAVA=$(which java)
+PERL=$(which perl)
+PYTHON=$(which python)
+WGET=$(which wget)
+RDIFF_BACKUP=$(which rdiff-backup)
+SOCAT=$(which socat)
+
+
+# Server Location
+# ---------------------------------------------------------------------------
+
+# The default location of server software and data.
+LOCATION="$HOME/mscs"# Minecraft Versions information
+
 
 # Minecraft Versions information
 # ---------------------------------------------------------------------------
