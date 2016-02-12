@@ -20,7 +20,7 @@ SOCAT=$(which socat)
 # ---------------------------------------------------------------------------
 
 # The default location of server software and data.
-LOCATION="$HOME/mscs"# Minecraft Versions information
+LOCATION="$HOME/mscs"
 
 
 # Minecraft Versions information
