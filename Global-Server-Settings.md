@@ -30,8 +30,8 @@ MINECRAFT_VERSIONS_URL=https://s3.amazonaws.com/Minecraft.Download/versions/vers
 
 # Minecraft Server Settings
 # ---------------------------------------------------------------------------
-# Default settings if not provided in the world's mscs.properties file.
 
+# Default settings if not provided in the world's mscs.properties file.
 DEFAULT_WORLD='world'
 DEFAULT_PORT='25565'
 DEFAULT_IP=''
