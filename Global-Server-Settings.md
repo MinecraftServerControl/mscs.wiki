@@ -32,7 +32,7 @@ OLD_DISABLED_WORLDS_LOCATION="$LOCATION/worlds-disabled"
 # Minecraft Versions
 # ---------------------------------------------------------------------------
 
-# The URL to download a fresh copy of the Minecraft `versions.json` file.
+# The URL to download a fresh copy of the Minecraft versions.json file.
 MINECRAFT_VERSIONS_URL=https://s3.amazonaws.com/Minecraft.Download/versions/versions.json
 
 # The location to store the versions.json file.
