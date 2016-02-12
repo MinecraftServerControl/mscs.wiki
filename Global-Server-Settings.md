@@ -22,10 +22,24 @@ SOCAT=$(which socat)
 # The default location of server software and data.
 LOCATION="$HOME/mscs"
 
+# The location to store files for each world server.
+WORLDS_LOCATION="$LOCATION/worlds"
 
-# Minecraft Versions information
+# The location old disabled worlds were stored in previous versions
+OLD_DISABLED_WORLDS_LOCATION="$LOCATION/worlds-disabled"
+
+
+# Minecraft Versions
 # ---------------------------------------------------------------------------
+
+# The URL to download a fresh copy of the Minecraft `versions.json` file.
 MINECRAFT_VERSIONS_URL=https://s3.amazonaws.com/Minecraft.Download/versions/versions.json
+
+# The location to store the versions.json file.
+VERSIONS_JSON="$DEFAULT_SERVER_LOCATION/versions.json"
+
+# The duration (in minutes) to keep the versions.json file before updating.
+VERSIONS_DURATION=1440
 
 
 # Minecraft Server Settings
@@ -95,22 +109,6 @@ DEFAULT_SERVER_COMMAND='$JAVA -Xms$INITIAL_MEMORY -Xmx$MAXIMUM_MEMORY -jar $SERV
 #   mscs-maximum-memory=2048M
 #   mscs-server-location=/opt/mscs/server
 #   mscs-server-command=$JAVA -Xms$INITIAL_MEMORY -Xmx$MAXIMUM_MEMORY -jar $SERVER_LOCATION/$SERVER_JAR $SERVER_ARGS
-
-
-# World (Server Instance) Configuration
-# ---------------------------------------------------------------------------
-
-# The location to store files for each world server.
-WORLDS_LOCATION="$LOCATION/worlds"
-
-# The location old disabled worlds were stored in previous versions
-OLD_DISABLED_WORLDS_LOCATION="$LOCATION/worlds-disabled"
-
-# The location to store the versions.json file.
-VERSIONS_JSON="$DEFAULT_SERVER_LOCATION/versions.json"
-
-# The duration (in minutes) to keep the versions.json file before updating.
-VERSIONS_DURATION=1440
 
 
 # Backup Configuration
