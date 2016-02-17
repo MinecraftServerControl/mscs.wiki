@@ -5,7 +5,7 @@
 ## Introduction
 MSCS has the ability to store server and world data on a user-by-user basis, allowing multiple users to run their respective worlds while preserving the data of other user worlds.
 
-For example, say I had two user accounts on my computer: `Bob` and `Jason`. I want `Bob` and `Jason` to have their own worlds stored in their respective user folders; in essence, I want `Bob` to only run and modify Bob's worlds and `Jason` to only run and modify Jason's worlds. MinecraftServerControlScript can do this!
+For example, say I had two user accounts on my computer: `Bob` and `Jason`. I want `Bob` to only run and modify Bob's worlds and `Jason` to only run and modify Jason's worlds. MinecraftServerControlScript has the capability to do this!
 
 ## Setup
 
@@ -13,7 +13,7 @@ To accomplish this, simply direct your users to use `msctl` in place of `mscs` w
 
 The location of the saved worlds will then be saved within the `/home/Bob/mscs/worlds` or `/home/Jason/mscs/worlds` directory, depending on the name of your user (instead of the global location /opt/mscs/worlds).
 
-**Please note: all users still need to coordinate ports that are being used, so that they don't overlap. 
+**Please note: all users still need to coordinate ports that are being used, so that they don't overlap.** 
 
 ## Adjusting server properties on a user-by-user basis
 We mentioned in the [README](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md) that you can adjust server properties by creating a `mscs` file in the `/etc/default/` folder. However, you can actually adjust server properties for each user, allowing full customization for every user to modify their server.
