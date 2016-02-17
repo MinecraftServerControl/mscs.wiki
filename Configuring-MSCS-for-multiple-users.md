@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="http://imgur.com/xq6yPTv.png" />
+</p> 
+
 ## Introduction
 MSCS has the ability to store server and world data on a user-by-user basis, allowing multiple users to run their respective worlds while preserving the data of other user worlds.
 
@@ -24,4 +28,8 @@ the above places.
 
 Please note: `$HOME` represents the home directory of the user that is 
 responsible for the script--in the example above, it would be `Jason` or `Bob` depending
+on what user was logged in. Once you've created the file, 
+you can then populate it with a list of properties
+[here](https://github.com/sandain/MinecraftServerControlScript/wiki/Global-Server-Settings).
+This properties will take precedent over the properties found in `/etc/default/mscs` file.
 
