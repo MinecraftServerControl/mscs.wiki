@@ -15,7 +15,7 @@ For instance, to create a world named `world`:
     
     msctl create world 25565
 
-To start `world`"
+To start `world`:
 
     msctl start world
 
