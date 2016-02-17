@@ -1,6 +1,6 @@
 <p align="center">
   <img src="http://imgur.com/xq6yPTv.png" />
-</p> 
+</p>
 
 # Index
 * [Overview](#overview)
@@ -52,11 +52,11 @@ Yes, you can use this command if you want to, but we don't guarantee that it wil
 
 ## Forge
 
-[Forge](http://www.minecraftforge.net/wiki/) versions 1.6.2-9.10.0.818 and greater have an easy to use installer that can be used to install all of the needed files to run a Forge server.  To install a version compatible with Minecraft 1.8, run the following as the `minecraft` user:
+[Forge](http://www.minecraftforge.net/wiki/) versions 1.6.2-9.10.0.818 and greater have an easy to use installer that can be used to install all of the needed files to run a Forge server. To install a version compatible with Minecraft 1.8, run the following as the `minecraft` user: (replace the download file with the version your require)
 
     sudo su minecraft
     cd /opt/mscs/server
-    wget http://files.minecraftforge.net/maven/net/minecraftforge/forge/1.8-11.14.2.1434/forge-1.8-11.14.2.1434-installer.jar 
+    wget http://files.minecraftforge.net/maven/net/minecraftforge/forge/1.8-11.14.2.1434/forge-1.8-11.14.2.1434-installer.jar
     java -jar forge-1.8-11.14.2.1434-installer.jar --installServer
 
 The installer should download the forge server jar to `/opt/mscs/server/forge-1.8-11.14.2.1434-universal.jar` and a bunch of library files in `/opt/mscs/server/libraries/`.
@@ -65,7 +65,7 @@ Now create a new server:
 
     mscs create forge 25565
 
-You can replace `forge` with whatever you want.  Make sure the port `25565` is an unused port
+You can replace `forge` with whatever you want. Make sure the port `25565` is an unused port
 
 This will create a new world in the worlds directory as well as a `mscs.properties` file:
 
@@ -94,7 +94,7 @@ Once you are done watching the server boot up, you can press `<Ctrl-D>` to detac
 
 ## SpigotMC
 
-Installing [SpigotMC](https://www.spigotmc.org/wiki/spigot/) is very similar to installing Forge.  Change to the `/opt/mscs/server/` directory, download the SpigotMC installer `BuildTools.jar`, and run the installer:
+Installing [SpigotMC](https://www.spigotmc.org/wiki/spigot/) is very similar to installing Forge. Change to the `/opt/mscs/server/` directory, download the SpigotMC installer `BuildTools.jar`, and run the installer:
 
     cd /opt/mscs/server
     wget https://hub.spigotmc.org/jenkins/job/BuildTools/lastSuccessfulBuild/artifact/target/BuildTools.jar
@@ -134,9 +134,9 @@ Once you are done watching the server boot up, you can press `<Ctrl-D>` to detac
 
 ## BungeeCord
 
-[BungeeCord](https://www.spigotmc.org/wiki/bungeecord/) is a proxy server that sits between the Minecraft client and server, and allows players on your server to easily transfer between worlds (regardless of whether the world is running on vanilla, Forge, SpigotMC, etc).  The setup for BungeeCord can be rather complex, to fully understand the configuration options available you should visit the [BungeeCord Configuration Guide](https://www.spigotmc.org/wiki/bungeecord-configuration-guide/).
+[BungeeCord](https://www.spigotmc.org/wiki/bungeecord/) is a proxy server that sits between the Minecraft client and server, and allows players on your server to easily transfer between worlds (regardless of whether the world is running on vanilla, Forge, SpigotMC, etc). The setup for BungeeCord can be rather complex, to fully understand the configuration options available you should visit the [BungeeCord Configuration Guide](https://www.spigotmc.org/wiki/bungeecord-configuration-guide/).
 
-Although BungeeCord is not a normal Minecraft server, MSCS is able to control the server as if it were normal with a little work.  Lets start by creating a fake world named `lobby` on the default port of `25565`
+Although BungeeCord is not a normal Minecraft server, MSCS is able to control the server as if it were normal with a little work. Lets start by creating a fake world named `lobby` on the default port of `25565`
 
     mscs create lobby 25565
 
@@ -155,7 +155,7 @@ Now, modify the `mscs.properties` file and add/alter these lines:
     mscs-server-jar=BungeeCord.jar
     mscs-server-url=http://ci.md-5.net/job/BungeeCord/lastSuccessfulBuild/artifact/bootstrap/target/BungeeCord.jar
 
-Now we need to create a `config.yml` file that will work for two worlds that we will name `alpha` and `beta` on ports `25566` and `25567` respectively.  Note, change the name of the admin from `sandain` to your Minecraft player name.
+Now we need to create a `config.yml` file that will work for two worlds that we will name `alpha` and `beta` on ports `25566` and `25567` respectively. Note, change the name of the admin from `sandain` to your Minecraft player name.
 ```
 groups:
   sandain:
@@ -200,12 +200,12 @@ ip_forward: false
 online_mode: true
 ```
 
-Now lets create the two worlds `alpha` and `beta`.  Since both worlds will only be accessed locally by the BungeeCord proxy server, lets use the optional `ip` argument for the MSCS `create` function to limit access to localhost:
+Now lets create the two worlds `alpha` and `beta`. Since both worlds will only be accessed locally by the BungeeCord proxy server, lets use the optional `ip` argument for the MSCS `create` function to limit access to localhost:
 
     mscs create alpha 25566 127.0.0.1
     mscs create beta 25567 127.0.0.1
 
-Allow the world servers to set themselves up.  Note, unless you have already accepted the EULA for each world, the worlds won't actually start.
+Allow the world servers to set themselves up. Note, unless you have already accepted the EULA for each world, the worlds won't actually start.
 
     mscs start
 
@@ -214,7 +214,7 @@ Now we can edit the `eula.txt` file for both worlds:
     editor /opt/mscs/worlds/alpha/eula.txt
     editor /opt/mscs/worlds/beta/eula.txt
 
-BungeeCord requires that the world servers be in offline mode.  But don't worry, BungeeCord handles authentication as long as `online_mode` is set to `true` in the `config.yml` file like the example above.  To do this, edit the `server.properties` file for the `alpha` and `beta` worlds and change the values of `online-mode` in both files to `false`.
+BungeeCord requires that the world servers be in offline mode. But don't worry, BungeeCord handles authentication as long as `online_mode` is set to `true` in the `config.yml` file like the example above. To do this, edit the `server.properties` file for the `alpha` and `beta` worlds and change the values of `online-mode` in both files to `false`.
 
     editor /opt/mscs/worlds/alpha/server.properties
     editor /opt/mscs/worlds/beta/server.properties
