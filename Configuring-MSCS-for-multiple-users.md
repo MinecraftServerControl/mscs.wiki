@@ -31,5 +31,5 @@ responsible for the script--in the example above, it would be `Jason` or `Bob` d
 on what user was logged in. Once you've created the file, 
 you can then populate it with a list of properties
 [here](https://github.com/sandain/MinecraftServerControlScript/wiki/Global-Server-Settings).
-This properties will take precedent over the properties found in `/etc/default/mscs` file.
+These individual user properties will take precedent over the global properties found in `/etc/default/mscs` file for the respective user.
 
