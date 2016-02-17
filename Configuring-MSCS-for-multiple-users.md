@@ -11,7 +11,17 @@ For example, say I had two user accounts on my computer: `Bob` and `Jason`. I wa
 
 To accomplish this, simply direct your users to use `msctl` in place of `mscs` when running commands (see [command reference](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md#command-reference)). That's it! 
 
-The location of the saved worlds will then be saved within the `/home/Bob/mscs/worlds` or `/home/Jason/mscs/worlds` directory, depending on the name of your user (instead of the global location /opt/mscs/worlds).
+For instance, to create a world named `world`:
+    
+    msctl create world 25565
+
+To start `world`"
+
+    msctl start world
+
+As one can see, you simply replace the `mscs` prefix with `msctl`.
+
+The location of the worlds will be saved within the `/home/USER/mscs/worlds` directory, where `USER` is the name of the user. So if you're logged in as Bob it'll be saved to `/home/Bob/mscs/worlds`.
 
 **Please note: all users still need to coordinate ports that are being used, so that they don't overlap.** 
 
