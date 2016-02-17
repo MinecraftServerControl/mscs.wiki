@@ -5,7 +5,7 @@
 # Index
 * [Introduction](#introduction)
 * [Setup](#setup)
-* [Adjusting server properties on a user-by-user basis](#adjusting-server-properties-on-a-user--by--user-basis)
+* [Adjusting server properties on a user-by-user basis](#adjusting-server-properties-on-a-user-by-user-basis)
 
 ## Introduction
 MSCS has the ability to store server and world data on a user-by-user basis, allowing multiple users to run their respective worlds while preserving the data of other user worlds.
