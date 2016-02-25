@@ -13,7 +13,7 @@ MSCS has the ability to store server and world data on a user-by-user basis, all
 For example, say I had two user accounts on my computer: `bob` and `jason`. I want `bob` to only run and modify Bob's worlds and `jason` to only run and modify Jason's worlds. MinecraftServerControlScript has the capability to do this!
 
 ## Setup
-To accomplish this, simply direct your users to use `msctl` in place of `mscs` when running commands (see [command reference](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md#command-reference)). That's it!
+To accomplish this, simply direct your users to use `msctl` in place of `mscs` when running commands (see [command reference](https://github.com/MinecraftServerControl/mscs/blob/master/README.md#command-reference)). That's it!
 
 For instance, to create a world named `world`:
 
@@ -30,7 +30,7 @@ The location of the worlds will be saved within the `$HOME/mscs/worlds` director
 **Please note: all users still need to coordinate ports that are being used, so that they don't overlap.**
 
 ## Adjusting server properties on a user-by-user basis
-The [README](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md) mentions that you can adjust server properties by creating a `mscs` file in the `/etc/default/` folder. However, you can also adjust server properties for each user, allowing full customization for every user to modify their servers.
+The [README](https://github.com/MinecraftServerControl/mscs/blob/master/README.md) mentions that you can adjust server properties by creating a `mscs` file in the `/etc/default/` folder. However, you can also adjust server properties for each user, allowing full customization for every user to modify their servers.
 
 Simply direct the user to create a file in one of the following places:
 
@@ -39,4 +39,4 @@ Simply direct the user to create a file in one of the following places:
 
 It doesn't matter where you create the file, as long as you put it in one of the above places.
 
-Please note: `$HOME` represents the home directory of the user that is running the script. In the example above, it would be `jason` or `bob` depending on which user ran the script. Once you've created the file, you can then populate it with a list of properties [here](https://github.com/sandain/MinecraftServerControlScript/wiki/Global-Server-Settings). These individual user properties will take precedent over the global properties found in `/etc/default/mscs` file for the respective user.
+Please note: `$HOME` represents the home directory of the user that is running the script. In the example above, it would be `jason` or `bob` depending on which user ran the script. Once you've created the file, you can then populate it with a list of properties [here](https://github.com/MinecraftServerControl/mscs/wiki/Global-Server-Settings). These individual user properties will take precedent over the global properties found in `/etc/default/mscs` file for the respective user.
