@@ -20,7 +20,7 @@ Here are some custom `mscs.properties` examples for the Minecraft Server Control
 
 If you want the custom settings before your world is created, be sure to edit `mscs.properties` after you create a new world and before you start it for the first time.
 
-Be sure to check out the [Adjusting World Properties section](https://github.com/sandain/MinecraftServerControlScript/blob/master/README.md#adjusting-world-properties) in the README for a list of all the settings and replacement variables available.
+Be sure to check out the [Adjusting World Properties section](https://github.com/MinecraftServerControl/mscs/blob/master/README.md#adjusting-world-properties) in the README for a list of all the settings and replacement variables available.
 
 
 ## Specific Minecraft Version
