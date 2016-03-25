@@ -2,7 +2,11 @@
   <img src="http://imgur.com/xq6yPTv.png" alt="MSCS Wiki" />
 </div>
 
-# Introduction
+# Index
+* [Introduction](#introduction)
+* [Manual Installation](#manual-installation)
+
+## Introduction
 Instructions for manual installation.
 
 Use this if the installer does not work (`sudo make install`) or if the installation requires custom locations, user accounts, or settings.
