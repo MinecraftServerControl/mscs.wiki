@@ -14,6 +14,8 @@ File locations and extensions for custom configuration files is specified in the
 ## Available Settings
 Only settings that will be changed need to be copied into the custom configuration file. The mscs script will use its defaults for settings are left out.
 
+Lines beginning with `#` are comments and can be left out of the custom configuration file.
+
 ````shell
 # Required Software
 # ---------------------------------------------------------------------------
