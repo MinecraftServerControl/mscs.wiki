@@ -1,9 +1,8 @@
-<p align="center">
-  <img src="http://imgur.com/xq6yPTv.png" />
-</p> 
+<div align="center">
+  <img src="http://imgur.com/xq6yPTv.png" alt="MSCS Wiki" />
+</div>
 
-
-###Use the navigation to the right to select an appropriate wiki page. 
+#### Use the navigation to the right to select an appropriate wiki page. 
 Otherwise, choose from the options below:
 
 ## Documentation
