@@ -5,7 +5,7 @@
 # Index
 * [Overview](#overview)
 * [Using Backup](#using-backup)
-  * [Using crontab](#using-crontab)
+  * [Scheduling backups](#scheduling-backups)
 * [Restoring From a Backup](#restoring-from-a-backup)
 
 
