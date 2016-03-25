@@ -7,12 +7,12 @@
 * [Available Settings](#available-settings)
 
 ## Introduction
-The default settings for the mscs script can be altered using either a global or personal configuration file.
+Default settings for the [MSCS] script can be altered using either a global or personal configuration file.
 
-File locations and extensions for custom configuration files is specified in the [README](https://github.com/MinecraftServerControl/mscs/blob/master/README.md#adjusting-global-server-settings-optional).
+File locations and extensions for custom configuration files is specified in the [README][adjusting global settings].
 
 ## Available Settings
-Only settings that will be changed need to be copied into the custom configuration file. The mscs script will use its defaults for settings are left out.
+Only settings that will be changed need to be copied into the custom configuration file. The [MSCS] script will use its defaults for settings are left out.
 
 Lines beginning with `#` are comments and can be left out of the custom configuration file.
 
@@ -145,3 +145,6 @@ OVERVIEWER_URL="http://overviewer.org"
 MAPS_URL="http://minecraft.server.com/maps"
 MAPS_LOCATION="$LOCATION/maps"
 ````
+
+[MSCS]: https://github.com/MinecraftServerControl/mscs "MinecraftServerControlScript"
+[adjusting global settings]: https://github.com/MinecraftServerControl/mscs/blob/master/README.md#adjusting-global-server-settings-optional
