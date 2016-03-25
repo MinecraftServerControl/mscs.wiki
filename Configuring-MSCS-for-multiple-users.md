@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="http://imgur.com/xq6yPTv.png" />
-</p>
+<div align="center">
+  <img src="http://imgur.com/xq6yPTv.png" alt="MSCS Wiki" />
+</div>
 
 # Index
 * [Introduction](#introduction)
@@ -27,7 +27,7 @@ You simply replace the `mscs` prefix with `msctl`.
 
 The location of the worlds will be saved within the `$HOME/mscs/worlds` directory, where `$HOME` is the home directory of the user. So if you're logged in as `bob`, and Bob's home directory is `/home/bob` it'll be saved to `/home/bob/mscs/worlds`.
 
-**Please note: all users still need to coordinate ports that are being used, so that they don't overlap.**
+**Please note: All users still need to coordinate system ports that are being used, so that they don't overlap.**
 
 ## Adjusting server properties on a user-by-user basis
 The [README](https://github.com/MinecraftServerControl/mscs/blob/master/README.md) mentions that you can adjust server properties by creating a `mscs` file in the `/etc/default/` folder. However, you can also adjust server properties for each user, allowing full customization for every user to modify their servers.
