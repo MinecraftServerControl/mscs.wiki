@@ -3,21 +3,19 @@
 </div>
 
 # Index
-* [Overview](#overview)
+* [Introduction](#introduction)
 * [Using Backup](#using-backup)
   * [Scheduling backups](#scheduling-backups)
 * [Restoring From a Backup](#restoring-from-a-backup)
 
+## Introduction
+MSCS uses rdiff-backup to backup all of the Minecraft world servers and their data.
 
-## Overview
-The MinecraftServerControlScript uses rdiff-backup to backup all of the Minecraft world servers and their data.
-
-rdiff-backup is used since it is incremental. This means your backups will not grow any larger than the amount of changes that have occurred in the directory you are backing up.
+rdiff-backup is used because it creates incremental backups. This means backups will not grow any larger than the amount of changes that have occurred in the directory this is backed up.
 
 >rdiff-backup backs up one directory to another, possibly over a network. The target directory ends up a copy of the source directory, but extra reverse diffs are stored in a special subdirectory of that target directory, so you can still recover files lost some time ago. The idea is to combine the best features of a mirror and an incremental backup. rdiff-backup also preserves subdirectories, hard links, dev files, permissions, uid/gid ownership, modification times, extended attributes, acls, and resource forks. Also, rdiff-backup can operate in a bandwidth efficient manner over a pipe, like rsync. Thus you can use rdiff-backup and ssh to securely back a hard drive up to a remote location, and only the differences will be transmitted. Finally, rdiff-backup is easy to use and settings have sensical defaults.
 
 Examples on the usage of rdiff-backup: http://www.nongnu.org/rdiff-backup/examples.html
-
 
 ## Using Backup
 This is the easy part.
@@ -28,13 +26,13 @@ Where `<world>` is the world to backup. Leaving `<world>` off will back up all w
 
 By default, backups are saved in `/opt/mscs/backups`.
 
-You can specify where backups are saved by changing `BACKUP_LOCATION` in `mscs.conf` or the `mscs` config file (See [adjusting global server settings](https://github.com/MinecraftServerControl/mscs/wiki/Global-Server-Settings)).
+The location backups are saved can be configured by changing `BACKUP_LOCATION` in `mscs.conf` or the `mscs` config file (See [adjusting global server settings](https://github.com/MinecraftServerControl/mscs/wiki/Global-Server-Settings)).
 
 
 ## Scheduling backups
 _See [Scheduling backups](https://github.com/MinecraftServerControl/mscs#scheduling-backups) in `README.md`_
 
-You can specify how long to keep backups by changing `BACKUP_DURATION` in `mscs.conf` or the `mscs` config file (See [adjusting global server settings](https://github.com/MinecraftServerControl/mscs/wiki/Global-Server-Settings)).
+The duration backups are kept can be configured by changing `BACKUP_DURATION` in `mscs.conf` or the `mscs` config file (See [adjusting global server settings](https://github.com/MinecraftServerControl/mscs/wiki/Global-Server-Settings)).
 
 ### Scheduling Examples
 Run the backup hourly.
