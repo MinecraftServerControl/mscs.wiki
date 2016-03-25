@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="http://imgur.com/xq6yPTv.png" />
-</p> 
+<div align="center">
+  <img src="http://imgur.com/xq6yPTv.png" alt="MSCS Wiki" />
+</div>
 
 # Index
 * [Overview](#overview)
@@ -10,53 +10,51 @@
 
 
 ## Overview
-
 The MinecraftServerControlScript uses rdiff-backup to backup all of the Minecraft world servers and their data.
 
 rdiff-backup is used since it is incremental. This means your backups will not grow any larger than the amount of changes that have occurred in the directory you are backing up.
 
-<blockquote>
-rdiff-backup backs up one directory to another, possibly over a network. The target directory ends up a copy of the source directory, but extra reverse diffs are stored in a special subdirectory of that target directory, so you can still recover files lost some time ago. The idea is to combine the best features of a mirror and an incremental backup. rdiff-backup also preserves subdirectories, hard links, dev files, permissions, uid/gid ownership, modification times, extended attributes, acls, and resource forks. Also, rdiff-backup can operate in a bandwidth efficient manner over a pipe, like rsync. Thus you can use rdiff-backup and ssh to securely back a hard drive up to a remote location, and only the differences will be transmitted. Finally, rdiff-backup is easy to use and settings have sensical defaults.
-</blockquote>
+>rdiff-backup backs up one directory to another, possibly over a network. The target directory ends up a copy of the source directory, but extra reverse diffs are stored in a special subdirectory of that target directory, so you can still recover files lost some time ago. The idea is to combine the best features of a mirror and an incremental backup. rdiff-backup also preserves subdirectories, hard links, dev files, permissions, uid/gid ownership, modification times, extended attributes, acls, and resource forks. Also, rdiff-backup can operate in a bandwidth efficient manner over a pipe, like rsync. Thus you can use rdiff-backup and ssh to securely back a hard drive up to a remote location, and only the differences will be transmitted. Finally, rdiff-backup is easy to use and settings have sensical defaults.
 
-Here are some examples on the usage of rdiff-backup:<br>
-http://www.nongnu.org/rdiff-backup/examples.html
+Examples on the usage of rdiff-backup: http://www.nongnu.org/rdiff-backup/examples.html
 
 
 ## Using Backup
-
 This is the easy part.
 
     mscs backup <world>
 
 Where `<world>` is the world to backup. Leaving `<world>` off will back up all worlds.
 
+By default, backups are saved in `/opt/mscs/backups`.
 
-### Using crontab
+You can specify where backups are saved by changing `BACKUP_LOCATION` in `mscs.conf` or the `mscs` config file (See [adjusting global server settings](https://github.com/MinecraftServerControl/mscs/wiki/Global-Server-Settings)).
 
+
+## Scheduling backups
+_See [Scheduling backups](https://github.com/MinecraftServerControl/mscs#scheduling-backups) in `README.md`_
+
+You can specify how long to keep backups by changing `BACKUP_DURATION` in `mscs.conf` or the `mscs` config file (See [adjusting global server settings](https://github.com/MinecraftServerControl/mscs/wiki/Global-Server-Settings)).
+
+### Scheduling Examples
 Run the backup hourly.
 
     # Minecraft backup worlds
-    0 * * * * mscs backup
+    0 * * * * /usr/local/bin/mscs backup
 
 Run the backup every 2 hours.
 
     # Minecraft backup worlds
-    0 */2 * * * mscs backup
+    0 */2 * * * /usr/local/bin/mscs backup
 
 Run the backup every day at midnight.
 
     # Minecraft backup worlds
-    0 0 * * * mscs backup
-
-For your specific backup needs, do some [research on cron jobs](https://www.google.com/search?q=cron+examples).
-
-Be sure to adjust `BACKUP_DURATION` in `/etc/default/mscs` to fit your backup needs!
+    0 0 * * * /usr/local/bin/mscs backup
 
 
 ## Restoring From a Backup
-
-To list the datetime of all available backups for a world named `alpha`:
+To list the date and time of all available backups for a world named `alpha`:
 
     mscs list-backups alpha
 
