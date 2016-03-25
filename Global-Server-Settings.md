@@ -2,7 +2,17 @@
   <img src="http://imgur.com/xq6yPTv.png" alt="MSCS Wiki" />
 </div>
 
-Copy/paste the following into a newly created `mscs.conf` or `mscs` file. The file location and extension is specified in the [README](https://github.com/MinecraftServerControl/mscs/blob/master/README.md#adjusting-global-server-settings-optional). You only need to copy the lines you want to edit, the mscs script will use defaults for the lines you leave out.
+# Index
+* [Introduction](#introduction)
+* [Available Settings](#available-settings)
+
+## Introduction
+The default settings for the mscs script can be altered using either a global or personal configuration file.
+
+File locations and extensions for custom configuration files is specified in the [README](https://github.com/MinecraftServerControl/mscs/blob/master/README.md#adjusting-global-server-settings-optional).
+
+## Available Settings
+Only settings that will be changed need to be copied into the custom configuration file. The mscs script will use its defaults for settings are left out.
 
 ````shell
 # Required Software
