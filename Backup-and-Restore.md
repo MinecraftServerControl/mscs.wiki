@@ -9,7 +9,7 @@
 * [Restoring From a Backup](#restoring-from-a-backup)
 
 ## Introduction
-MSCS uses rdiff-backup to backup all of the Minecraft world servers and their data.
+[MSCS] uses rdiff-backup to backup all of the Minecraft world servers and their data.
 
 rdiff-backup is used because it creates incremental backups. This means backups will not grow any larger than the amount of changes that have occurred in the directory this is backed up.
 
@@ -26,13 +26,13 @@ Where `<world>` is the world to backup. Leaving `<world>` off will back up all w
 
 By default, backups are saved in `/opt/mscs/backups`.
 
-The location backups are saved can be configured by changing `BACKUP_LOCATION` in `mscs.conf` or the `mscs` config file (See [adjusting global server settings](https://github.com/MinecraftServerControl/mscs/wiki/Global-Server-Settings)).
+The location backups are saved can be configured by changing `BACKUP_LOCATION` in `mscs.conf` or the `mscs` config file (See [adjusting global server settings][global settings]).
 
 
 ## Scheduling backups
-_See [Scheduling backups](https://github.com/MinecraftServerControl/mscs#scheduling-backups) in `README.md`_
+_See [Scheduling backups] in `README.md`_
 
-The duration backups are kept can be configured by changing `BACKUP_DURATION` in `mscs.conf` or the `mscs` config file (See [adjusting global server settings](https://github.com/MinecraftServerControl/mscs/wiki/Global-Server-Settings)).
+The duration backups are kept can be configured by changing `BACKUP_DURATION` in `mscs.conf` or the `mscs` config file (See [adjusting global server settings][global settings]).
 
 ### Scheduling Examples
 Run the backup hourly.
@@ -59,3 +59,8 @@ To list the date and time of all available backups for a world named `alpha`:
 To restore a specific backup for `alpha`:
 
     mscs restore-backup alpha 2015-03-25T21:15:11-06:00
+
+
+[MSCS]: https://github.com/MinecraftServerControl/mscs "MinecraftServerControlScript"
+[Scheduling backups]: https://github.com/MinecraftServerControl/mscs#scheduling-backups
+[global settings]: https://github.com/MinecraftServerControl/mscs/wiki/Global-Server-Settings
