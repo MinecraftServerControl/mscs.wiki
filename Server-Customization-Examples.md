@@ -271,9 +271,9 @@ These settings can be used in case `server.properties` is overwritten or deleted
     enable-query=true
     query.port=25565
 
-Download the mod pack to the world directory
+[Download][bteam] the mod pack to the world directory
 
-    wget http://mirror.technicpack.net/Technic/servers/bteam/<current_version>.zip
+    wget http://servers.technicpack.net/Technic/servers/bteam/BTeam_Server_v1.0.12c.zip
 
 Unzip the mod pack
 
