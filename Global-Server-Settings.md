@@ -147,4 +147,4 @@ MAPS_LOCATION="$LOCATION/maps"
 ````
 
 [MSCS]: https://github.com/MinecraftServerControl/mscs "MinecraftServerControlScript"
-[adjusting global settings]: https://github.com/MinecraftServerControl/mscs/blob/master/README.md#adjusting-global-server-settings-optional
+[adjusting global settings]: https://github.com/MinecraftServerControl/mscs/blob/master/README.md#adjusting-global-server-settings
