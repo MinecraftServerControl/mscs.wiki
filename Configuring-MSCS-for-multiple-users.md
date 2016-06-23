@@ -40,7 +40,7 @@ Server properties can be adjusted on a user-by-user basis by creating a `mscs.de
 
 Each location above is valid for per-user customization.
 
-Please note: `$HOME` represents the home directory of the user that is running the script. In the example above, it would be `jason` or `bob` depending on which user ran the script. Once the file is created, custom properties can be specified. These individual user properties will take precedent over the default properties found in the script.
+Please note: `$HOME` represents the home directory of the user that is running the script. In the example above, it would be `/home/jason` or `/home/bob` depending on which user ran the script. Once the file is created, custom properties can be specified. These individual user properties will take precedent over the default properties found in the script.
 
 [MSCS]: https://github.com/MinecraftServerControl/mscs "MinecraftServerControlScript"
 [command reference]: https://github.com/MinecraftServerControl/mscs/blob/master/README.md#command-reference
