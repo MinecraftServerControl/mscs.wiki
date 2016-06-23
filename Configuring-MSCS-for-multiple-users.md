@@ -37,8 +37,8 @@ Server properties can be adjusted globally by creating a `mscs` file in the `/et
 
 To use this feature, user will need to create a file in one of the following places:
 
-1. `$HOME/mscs.conf`
-1. `$HOME/.config/mscs/mscs.conf`
+1. `$HOME/mscs.defaults`
+1. `$HOME/.config/mscs/mscs.defaults`
 
 Each location above is valid for per-user customization.
 
