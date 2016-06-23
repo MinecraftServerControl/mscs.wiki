@@ -9,7 +9,7 @@
 ## Introduction
 Default settings for the [MSCS] script can be altered using either a global or personal configuration file.
 
-File locations and extensions for custom configuration files is specified in the [README][adjusting global settings].
+File locations and extensions for custom configuration files is specified in the [README][adjusting-global-server-properties].
 
 ## Available Settings
 Only settings that will be changed need to be copied into the custom configuration file. The [MSCS] script will use its defaults for settings are left out.
