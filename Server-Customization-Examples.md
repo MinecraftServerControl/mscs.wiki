@@ -127,7 +127,7 @@ Start the server:
 
 If the server fails to start, the `eula.txt` file may need to be edited and accepted:
 
-    editor /opt/mscs/worlds/forge/eula.txt
+    editor /opt/mscs/worlds/spigot/eula.txt
 
 The server should start up and run  
 The server startup can be monitored by running:
