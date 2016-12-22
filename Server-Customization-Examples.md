@@ -152,7 +152,7 @@ Change the directory to the world that was created:
 
 This will create the directory `lobby` in `/opt/mscs/worlds` as well as the `server.properties` and `mscs.properties` files:
 
-`server.properties` is needed for this server. Delete this file.
+`server.properties` is not needed for this server. Delete this file.
 
     rm server.properties
 
