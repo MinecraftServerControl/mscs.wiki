@@ -14,9 +14,9 @@ Use this if the installer does not work (`sudo make install`) or if the installa
 ## Manual Installation
 To get a server to run this script on startup, and cleanly stop the server on shutdown, the [MSCS] script must be copied to `/usr/local/bin/`, have execute permissions set, and the system must run the script on startup and shutdown. For Bash completion support, the `mscs.completion` script must be copied to `/etc/bash_completion.d/`. For security reasons, the script runs with an account named `minecraft` rather than `root`. The `minecraft` account must be created before the script is used.
 
-Create the `minecraft` user
+Create the `minecraft` user:
 
-    sudo adduser --system --group --home /opt/mscs --quiet minecraft
+    useradd --system --user-group --create-home -K UMASK=0022 --home /opt/mscs minecraft
 
 Install the script:
 
