@@ -74,7 +74,7 @@ Modify the `mscs.properties` file and add/alter these lines, replacing versions 
 
     mscs-client-version=1.8.4
     mscs-server-version=1.8.4
-    mscs-server-jar=forge-1.8.9-11.15.1.1722-installer.jar
+    mscs-server-jar=forge-1.8.9-11.15.1.1722-universal.jar
     mscs-server-url=
 
 Start the server:
