@@ -92,6 +92,8 @@ The server startup can be monitored by running:
 
 Once you are done watching the server boot up, you can press `<Ctrl-D>` to detach.
 
+Simply add mods as you would normally by dragging them into the `/opt/mscs/worlds/forge/mods` folder,
+assuming `forge` is the name of your world.
 
 ## SpigotMC
 Installing [SpigotMC] is very similar to installing Forge. Change to the `/opt/mscs/server/` directory, [download][download spigot] the SpigotMC installer `BuildTools.jar`, and run the following as the `minecraft` user (`sudo su minecraft`):
