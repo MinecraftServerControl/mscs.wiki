@@ -114,7 +114,8 @@ Change the directory to the world that was created:
 
     cd /opt/mscs/worlds/spigot
 
-Modify the `mscs.properties` file and add/alter these lines, replacing versions and file paths as needed:
+Modify the `mscs.properties` file and add/alter these lines, replacing versions and file paths as needed. You will
+need to change the `mscs-server-jar` as a bare minimum:
 
     mscs-client-version=1.8.7
     mscs-server-version=1.8.7
@@ -136,6 +137,7 @@ The server startup can be monitored by running:
 
 Once you are done watching the server boot up, you can press `<Ctrl-D>` to detach.
 
+Simply add plugins as you would normally by dragging them into the `/opt/mscs/worlds/spigot/plugins/` folder.
 
 ## BungeeCord
 [BungeeCord] is a proxy server that sits between the Minecraft client and server that allows players on a server to easily transfer between worlds (regardless of whether the world is running on vanilla, Forge, SpigotMC, etc). The setup for BungeeCord can be rather complex. To fully understand the configuration options available, visit the [BungeeCord Configuration Guide].
