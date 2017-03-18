@@ -137,7 +137,8 @@ The server startup can be monitored by running:
 
 Once you are done watching the server boot up, you can press `<Ctrl-D>` to detach.
 
-Simply add plugins as you would normally by dragging them into the `/opt/mscs/worlds/spigot/plugins/` folder.
+Simply add plugins as you would normally by dragging them into the `/opt/mscs/worlds/spigot/plugins` folder,
+assuming `spigot` is the name of your world.
 
 ## BungeeCord
 [BungeeCord] is a proxy server that sits between the Minecraft client and server that allows players on a server to easily transfer between worlds (regardless of whether the world is running on vanilla, Forge, SpigotMC, etc). The setup for BungeeCord can be rather complex. To fully understand the configuration options available, visit the [BungeeCord Configuration Guide].
